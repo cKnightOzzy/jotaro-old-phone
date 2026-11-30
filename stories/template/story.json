@@ -259,25 +259,39 @@
       "name": "小七",
       "phone": "",
       "bio": ""
+    },
+    {
+      "id": "acad-laura-bennett",
+      "name": "Laura Bennett",
+      "phone": "",
+      "bio": ""
+    },
+    {
+      "id": "acad-maya-patel",
+      "name": "Maya Patel",
+      "phone": "",
+      "bio": ""
+    },
+    {
+      "id": "acad-michael-reed",
+      "name": "Michael Reed",
+      "phone": "",
+      "bio": ""
+    },
+    {
+      "id": "acad-noah-williams",
+      "name": "Noah Williams",
+      "phone": "",
+      "bio": ""
+    },
+    {
+      "id": "acad-anne-foster",
+      "name": "Anne Foster",
+      "phone": "",
+      "bio": ""
     }
   ],
   "chats": [
-    {
-      "id": "test-chat-messages",
-      "app": "messages",
-      "title": "测试会话",
-      "participants": [
-        "owner",
-        "test-contact"
-      ],
-      "messages": [
-        {
-          "id": "test-message-messages",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
-        }
-      ]
-    },
     {
       "id": "test-chat-qq",
       "app": "qq",
@@ -485,6 +499,244 @@
           "senderId": "owner"
         }
       ]
+    },
+    {
+      "id": "academic-sms-0",
+      "app": "messages",
+      "title": "Laura Bennett",
+      "participants": [
+        "owner",
+        "acad-laura-bennett"
+      ],
+      "messages": [
+        {
+          "id": "acad-sms-0-0",
+          "body": "Found the boots. They were in the teaching lab fridge room.",
+          "senderId": "acad-laura-bennett"
+        },
+        {
+          "id": "acad-sms-0-1",
+          "body": "Why?",
+          "senderId": "owner"
+        },
+        {
+          "id": "acad-sms-0-2",
+          "body": "Excellent question.",
+          "senderId": "acad-laura-bennett"
+        },
+        {
+          "id": "acad-sms-0-3",
+          "body": "Also your coffee is still in the microwave.",
+          "senderId": "owner"
+        },
+        {
+          "id": "acad-sms-0-4",
+          "body": "Throw it out.",
+          "senderId": "acad-laura-bennett"
+        }
+      ]
+    },
+    {
+      "id": "academic-sms-1",
+      "app": "messages",
+      "title": "Maya Patel",
+      "participants": [
+        "owner",
+        "acad-maya-patel"
+      ],
+      "messages": [
+        {
+          "id": "acad-sms-1-0",
+          "body": "I'm outside 314 but it's locked. Are we meeting in your office?",
+          "senderId": "acad-maya-patel"
+        },
+        {
+          "id": "acad-sms-1-1",
+          "body": "312. My mistake.",
+          "senderId": "owner"
+        },
+        {
+          "id": "acad-sms-1-2",
+          "body": "Ah got it!",
+          "senderId": "acad-maya-patel"
+        }
+      ]
+    },
+    {
+      "id": "academic-sms-2",
+      "app": "messages",
+      "title": "Michael Reed",
+      "participants": [
+        "owner",
+        "acad-michael-reed"
+      ],
+      "messages": [
+        {
+          "id": "acad-sms-2-0",
+          "body": "Are you coming to the faculty meeting or should I eat your sandwich",
+          "senderId": "acad-michael-reed"
+        },
+        {
+          "id": "acad-sms-2-1",
+          "body": "I'm coming.",
+          "senderId": "owner"
+        },
+        {
+          "id": "acad-sms-2-2",
+          "body": "That wasn't an answer to the second part",
+          "senderId": "acad-michael-reed"
+        },
+        {
+          "id": "acad-sms-2-3",
+          "body": "Don't touch it.",
+          "senderId": "owner"
+        }
+      ]
+    },
+    {
+      "id": "academic-sms-3",
+      "app": "messages",
+      "title": "Noah Williams",
+      "participants": [
+        "owner",
+        "acad-noah-williams"
+      ],
+      "messages": [
+        {
+          "id": "acad-sms-3-0",
+          "body": "The projector isn't picking up the laptop in 204.",
+          "senderId": "acad-noah-williams"
+        },
+        {
+          "id": "acad-sms-3-1",
+          "body": "Try the HDMI input on the wall panel.",
+          "senderId": "owner"
+        },
+        {
+          "id": "acad-sms-3-2",
+          "body": "That worked. Thanks!",
+          "senderId": "acad-noah-williams"
+        }
+      ]
+    },
+    {
+      "id": "academic-sms-4",
+      "app": "messages",
+      "title": "Laura Bennett",
+      "participants": [
+        "owner",
+        "acad-laura-bennett"
+      ],
+      "messages": [
+        {
+          "id": "acad-sms-4-0",
+          "body": "The wind is getting worse out here.",
+          "senderId": "acad-laura-bennett"
+        },
+        {
+          "id": "acad-sms-4-1",
+          "body": "Cancel the shore lab. I'll notify the students.",
+          "senderId": "owner"
+        },
+        {
+          "id": "acad-sms-4-2",
+          "body": "Will do. I'll tell the TAs.",
+          "senderId": "acad-laura-bennett"
+        }
+      ]
+    },
+    {
+      "id": "academic-sms-5",
+      "app": "messages",
+      "title": "Maya Patel",
+      "participants": [
+        "owner",
+        "acad-maya-patel"
+      ],
+      "messages": [
+        {
+          "id": "acad-sms-5-0",
+          "body": "The freezer alarm went off. I'm in the lab now.",
+          "senderId": "acad-maya-patel"
+        },
+        {
+          "id": "acad-sms-5-1",
+          "body": "Keep the door closed. What's the display reading?",
+          "senderId": "owner"
+        },
+        {
+          "id": "acad-sms-5-2",
+          "body": "-17.8 and dropping again.",
+          "senderId": "acad-maya-patel"
+        },
+        {
+          "id": "acad-sms-5-3",
+          "body": "Call facilities and log the reading. I'll be there in ten minutes.",
+          "senderId": "owner"
+        }
+      ]
+    },
+    {
+      "id": "academic-sms-6",
+      "app": "messages",
+      "title": "Michael Reed",
+      "participants": [
+        "owner",
+        "acad-michael-reed"
+      ],
+      "messages": [
+        {
+          "id": "acad-sms-6-0",
+          "body": "Did you submit your course schedule yet",
+          "senderId": "acad-michael-reed"
+        },
+        {
+          "id": "acad-sms-6-1",
+          "body": "Yes.",
+          "senderId": "owner"
+        },
+        {
+          "id": "acad-sms-6-2",
+          "body": "How",
+          "senderId": "acad-michael-reed"
+        },
+        {
+          "id": "acad-sms-6-3",
+          "body": "Emailed Anne.",
+          "senderId": "owner"
+        },
+        {
+          "id": "acad-sms-6-4",
+          "body": "Right. Of course.",
+          "senderId": "acad-michael-reed"
+        }
+      ]
+    },
+    {
+      "id": "academic-sms-7",
+      "app": "messages",
+      "title": "Anne Foster",
+      "participants": [
+        "owner",
+        "acad-anne-foster"
+      ],
+      "messages": [
+        {
+          "id": "acad-sms-7-0",
+          "body": "Your 2 pm advisee is at the department office. Should I send her upstairs?",
+          "senderId": "acad-anne-foster"
+        },
+        {
+          "id": "acad-sms-7-1",
+          "body": "Yes, thank you.",
+          "senderId": "owner"
+        },
+        {
+          "id": "acad-sms-7-2",
+          "body": "Sent her up.",
+          "senderId": "acad-anne-foster"
+        }
+      ]
     }
   ],
   "content": {
@@ -560,12 +812,388 @@
     ],
     "mail": [
       {
-        "id": "test-item-mail",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
+        "id": "academic-mail-1",
+        "title": "Question about Figure 2 in the lab report",
+        "sender": "Emily Chen",
+        "body": "Dear Professor Kujo,\n\nShould we include our Site B salinity measurement of 12.4 ppt? It is much lower than the other groups' values, but it matches our field notes. Should we exclude it as an outlier?\n\nThank you,\nEmily",
         "kind": "text",
-        "meta": {}
+        "read": true
+      },
+      {
+        "id": "academic-mail-2",
+        "title": "Re: Question about Figure 2 in the lab report",
+        "sender": "Jotaro Kujo",
+        "body": "Hi Emily,\n\nKeep the measurement. Check your field notes for the sampling time, tide, and any calibration issues. Report what you measured, then discuss why it may differ from the other groups. Don't exclude a value simply because it is unexpected.\n\nBest,\nJ. Kujo",
+        "kind": "text",
+        "outgoing": true,
+        "read": true,
+        "meta": {
+          "to": "Emily Chen"
+        }
+      },
+      {
+        "id": "academic-mail-3",
+        "title": "Office hours this week",
+        "sender": "Daniel Brooks",
+        "body": "Hi Professor,\n\nI have another class during Wednesday office hours. Could we meet Thursday? I'm still confused about recruitment versus population growth in Friday's example.\n\nThanks,\nDaniel",
+        "kind": "text",
+        "read": true
+      },
+      {
+        "id": "academic-mail-4",
+        "title": "Re: Office hours this week",
+        "sender": "Jotaro Kujo",
+        "body": "Hi Daniel,\n\nThursday at 2:30 works. Bring your notes from Friday and the population model worksheet. We can go through the example together.\n\nJ. Kujo",
+        "kind": "text",
+        "outgoing": true,
+        "read": true,
+        "meta": {
+          "to": "Daniel Brooks"
+        }
+      },
+      {
+        "id": "academic-mail-5",
+        "title": "Transect data — revised analysis",
+        "sender": "Maya Patel",
+        "body": "Hi Jotaro,\n\nThe revised script is on the lab drive. The site effect remains significant without the incomplete transects, but the confidence intervals are wider. I also realized my first model treated quadrats within a transect as independent. Can we discuss tomorrow?\n\nMaya",
+        "kind": "text",
+        "read": true
+      },
+      {
+        "id": "academic-mail-6",
+        "title": "Re: Transect data — revised analysis",
+        "sender": "Jotaro Kujo",
+        "body": "Maya,\n\nYes. Leave the manuscript as it is for now. Send me the model output and a plot of the residuals before the meeting. I'd also like to see the estimates with all transects included.\n\nGood catch on the quadrats.\n\nJotaro",
+        "kind": "text",
+        "outgoing": true,
+        "read": true,
+        "meta": {
+          "to": "Maya Patel"
+        }
+      },
+      {
+        "id": "academic-mail-7",
+        "title": "Friday field lab / weather",
+        "sender": "Laura Bennett",
+        "body": "Hi Jotaro,\n\nFriday's forecast isn't looking good. Should we use the preserved specimens or move the data workshop forward if we cancel? The TAs need to know by Thursday. We're also missing three pairs of size 8 boots again.\n\nLaura",
+        "kind": "text",
+        "read": true
+      },
+      {
+        "id": "academic-mail-8",
+        "title": "Re: Friday field lab / weather",
+        "sender": "Jotaro Kujo",
+        "body": "Laura,\n\nMove the data workshop forward if conditions are unsafe. I'll make the call Thursday morning and post an announcement. Please have the TAs check the drying room for the boots.\n\nThanks,\nJotaro",
+        "kind": "text",
+        "outgoing": true,
+        "read": true,
+        "meta": {
+          "to": "Laura Bennett"
+        }
+      },
+      {
+        "id": "academic-mail-9",
+        "title": "Reminder: Spring course schedule — changes due Friday",
+        "sender": "Biology Department Office",
+        "body": "Dear colleagues,\n\nPlease review the spring teaching schedule and send corrections by noon Friday. Confirm your lab sections and enrollment caps. Room assignments are preliminary.\n\nIf you have already responded, no further action is needed.\n\nBest,\nAnne",
+        "kind": "text",
+        "read": true
+      },
+      {
+        "id": "academic-mail-10",
+        "title": "BIO 241 midterm — grading update",
+        "sender": "Noah Williams",
+        "body": "Hi Professor Kujo,\n\nWe've finished Questions 1–4. Several students interpreted 'net movement' in Question 5 differently. I've put six examples in the grading folder. Could you review them before tomorrow's TA meeting?\n\nThanks,\nNoah",
+        "kind": "text",
+        "read": true
+      },
+      {
+        "id": "academic-mail-11",
+        "title": "Re: BIO 241 midterm — grading update",
+        "sender": "Jotaro Kujo",
+        "body": "Noah,\n\nI'll review them this afternoon. Hold Question 5 until we've agreed on the rubric. If the wording allowed both interpretations, we should account for that consistently.\n\nJ. Kujo",
+        "kind": "text",
+        "outgoing": true,
+        "read": true,
+        "meta": {
+          "to": "Noah Williams"
+        }
+      },
+      {
+        "id": "academic-mail-12",
+        "title": "Absence from Friday's lab",
+        "sender": "Sofia Martinez",
+        "body": "Dear Professor Kujo,\n\nI'm sick and won't be able to attend Friday's lab. Is there a makeup section, or should I complete an alternative assignment?\n\nSofia",
+        "kind": "text",
+        "read": false
+      },
+      {
+        "id": "academic-mail-13",
+        "title": "Re: Absence from Friday's lab",
+        "sender": "Jotaro Kujo",
+        "body": "Hi Sofia,\n\nPlease stay home if you're ill. Email Laura about available makeup sections once you're feeling better. If none fit your schedule, we'll arrange an alternative.\n\nBest,\nJ. Kujo",
+        "kind": "text",
+        "outgoing": true,
+        "read": true,
+        "meta": {
+          "to": "Sofia Martinez"
+        }
+      },
+      {
+        "id": "academic-mail-14",
+        "title": "Letter of recommendation request",
+        "sender": "Alex Kim",
+        "body": "Dear Professor Kujo,\n\nI took Marine Ecology with you last spring and worked on the eelgrass project over the summer. Would you be willing to write a recommendation for my graduate applications? The first deadline is December 1.\n\nBest,\nAlex",
+        "kind": "text",
+        "read": true
+      },
+      {
+        "id": "academic-mail-15",
+        "title": "Re: Letter of recommendation request",
+        "sender": "Jotaro Kujo",
+        "body": "Hi Alex,\n\nYes. Send me your CV, draft statement, program list, and deadlines. Include a short summary of your work on the eelgrass project. Please send the materials at least three weeks before the first deadline.\n\nJ. Kujo",
+        "kind": "text",
+        "outgoing": true,
+        "read": true,
+        "meta": {
+          "to": "Alex Kim"
+        }
+      },
+      {
+        "id": "academic-mail-16",
+        "title": "Interlibrary loan request available",
+        "sender": "University Library",
+        "body": "Your requested article is available through your library account. Please access it before the delivery link expires. This is an automated notification; replies are not monitored.",
+        "kind": "text",
+        "read": false
+      },
+      {
+        "id": "academic-mail-17",
+        "title": "Seminar speaker next month",
+        "sender": "Michael Reed",
+        "body": "Jotaro,\n\nWould you be available to meet Dr. Alvarez before her seminar? Her new work on larval dispersal overlaps with your group's project. I can put you down for 11:30 if that works.\n\nMichael",
+        "kind": "text",
+        "read": true
+      },
+      {
+        "id": "academic-mail-18",
+        "title": "Re: Seminar speaker next month",
+        "sender": "Jotaro Kujo",
+        "body": "11:30 works. Please send me her paper when you have it.\n\nJotaro",
+        "kind": "text",
+        "outgoing": true,
+        "read": true,
+        "meta": {
+          "to": "Michael Reed"
+        }
+      },
+      {
+        "id": "academic-mail-19",
+        "title": "Abstract for coastal ecology meeting",
+        "sender": "Maya Patel",
+        "body": "Hi Jotaro,\n\nThe abstract deadline is next Wednesday. I've cut the draft to 248 words, but I'm not sure whether to include the preliminary temperature results. The draft is in the conference folder.\n\nMaya",
+        "kind": "text",
+        "read": true
+      },
+      {
+        "id": "academic-mail-20",
+        "title": "Re: Abstract for coastal ecology meeting",
+        "sender": "Jotaro Kujo",
+        "body": "Leave the temperature results out unless the analysis is ready. The recruitment findings are enough for the abstract. I'll read the draft tomorrow.\n\nJotaro",
+        "kind": "text",
+        "outgoing": true,
+        "read": true,
+        "meta": {
+          "to": "Maya Patel"
+        }
+      },
+      {
+        "id": "academic-mail-21",
+        "title": "Annual research compliance training",
+        "sender": "Research Administration",
+        "body": "Our records indicate that your annual research compliance refresher is due next month. Please complete the assigned module through the university training portal. If you recently completed it, allow two business days for the record to update.",
+        "kind": "text",
+        "read": true
+      },
+      {
+        "id": "academic-mail-22",
+        "title": "Independent study next semester",
+        "sender": "Grace Liu",
+        "body": "Dear Professor Kujo,\n\nI'm a junior interested in coastal restoration. Are you accepting independent study students next semester? I have taken Ecology and Statistics but have not worked in a research lab before.\n\nThank you,\nGrace",
+        "kind": "text",
+        "read": true
+      },
+      {
+        "id": "academic-mail-23",
+        "title": "Re: Independent study next semester",
+        "sender": "Jotaro Kujo",
+        "body": "Hi Grace,\n\nI may have space for one student. Send me your availability and a paragraph about what you would like to investigate. We can discuss whether there is a suitable project.\n\nBest,\nJ. Kujo",
+        "kind": "text",
+        "outgoing": true,
+        "read": true,
+        "meta": {
+          "to": "Grace Liu"
+        }
+      },
+      {
+        "id": "academic-mail-24",
+        "title": "Freezer inventory",
+        "sender": "Laura Bennett",
+        "body": "Hi Jotaro,\n\nCould your group label the remaining sample boxes in the -20 freezer by Monday? We need the shelf space before the next shipment. There are two blue boxes with dates but no project names.\n\nLaura",
+        "kind": "text",
+        "read": false
+      },
+      {
+        "id": "academic-mail-25",
+        "title": "Re: Freezer inventory",
+        "sender": "Jotaro Kujo",
+        "body": "Those are ours. Maya and I will check them Friday. Don't discard anything from that shelf yet.\n\nJotaro",
+        "kind": "text",
+        "outgoing": true,
+        "read": true,
+        "meta": {
+          "to": "Laura Bennett"
+        }
+      },
+      {
+        "id": "academic-mail-26",
+        "title": "Invitation to review a manuscript",
+        "sender": "Journal Editorial Office",
+        "body": "Dear Dr. Kujo,\n\nWe invite you to review a manuscript concerning environmental drivers of juvenile recruitment in coastal habitats. Please indicate within seven days whether you can undertake the review. The proposed review period is three weeks.\n\nSincerely,\nEditorial Office",
+        "kind": "text",
+        "read": true
+      },
+      {
+        "id": "academic-mail-27",
+        "title": "Updated rubric posted",
+        "sender": "Noah Williams",
+        "body": "Hi Professor,\n\nI've updated the Question 5 rubric and rechecked the papers we discussed. The TAs will finish grading tomorrow morning. I'll send the grade distribution before releasing anything.\n\nNoah",
+        "kind": "text",
+        "read": true
+      },
+      {
+        "id": "academic-mail-28",
+        "title": "Re: Updated rubric posted",
+        "sender": "Jotaro Kujo",
+        "body": "Thanks. Check that the same adjustment was applied to every section.\n\nJ. Kujo",
+        "kind": "text",
+        "outgoing": true,
+        "read": true,
+        "meta": {
+          "to": "Noah Williams"
+        }
+      },
+      {
+        "id": "academic-mail-29",
+        "title": "Work order received: Room 312",
+        "sender": "Facilities Service Desk",
+        "body": "Your request concerning the intermittent ceiling light in Room 312 has been received. A technician will be assigned during normal service hours. Please reference the work order number in any follow-up.",
+        "kind": "text",
+        "read": true
+      },
+      {
+        "id": "academic-mail-30",
+        "title": "Advising appointments",
+        "sender": "Anne Foster",
+        "body": "Hi Jotaro,\n\nRegistration opens next week. Could you add a few advising slots to your calendar? Two of your advisees have holds that require a meeting before they can register.\n\nThanks,\nAnne",
+        "kind": "text",
+        "read": true
+      },
+      {
+        "id": "academic-mail-31",
+        "title": "Re: Advising appointments",
+        "sender": "Jotaro Kujo",
+        "body": "Anne,\n\nI've added slots Tuesday and Thursday afternoon. Please send them the booking link.\n\nThanks,\nJotaro",
+        "kind": "text",
+        "outgoing": true,
+        "read": true,
+        "meta": {
+          "to": "Anne Foster"
+        }
+      },
+      {
+        "id": "academic-mail-32",
+        "title": "Re: Question about Figure 2",
+        "sender": "Emily Chen",
+        "body": "Hi Professor Kujo,\n\nWe checked the notes and Site B was sampled shortly after heavy rain. We'll keep the value and discuss freshwater runoff as one possible explanation, without claiming that's definitely what happened.\n\nThank you!\nEmily",
+        "kind": "text",
+        "read": false
+      },
+      {
+        "id": "academic-mail-33",
+        "title": "Thursday seminar: Connectivity in changing coastal ecosystems",
+        "sender": "Department Seminar Series",
+        "body": "Please join us Thursday at 4:00 PM for the Biology Department seminar. Coffee will be available outside the lecture hall at 3:45. Graduate students are invited to attend the discussion afterward.",
+        "kind": "text",
+        "read": true
+      },
+      {
+        "id": "academic-mail-34",
+        "title": "Re: Abstract for coastal ecology meeting",
+        "sender": "Maya Patel",
+        "body": "Hi Jotaro,\n\nI've removed the temperature results and revised the final sentence. The abstract is now 221 words. I also checked the author order with Laura.\n\nMaya",
+        "kind": "text",
+        "read": true
+      },
+      {
+        "id": "academic-mail-35",
+        "title": "Re: Re: Abstract for coastal ecology meeting",
+        "sender": "Jotaro Kujo",
+        "body": "Looks good. Submit this version and save the confirmation in the conference folder.\n\nJotaro",
+        "kind": "text",
+        "outgoing": true,
+        "read": true,
+        "meta": {
+          "to": "Maya Patel"
+        }
+      },
+      {
+        "id": "academic-mail-36",
+        "title": "Purchase request returned for correction",
+        "sender": "Purchasing Office",
+        "body": "The purchase request for field sampling supplies has been returned. Please provide the project account code and a brief business purpose before resubmitting. The request has not been placed with the vendor.",
+        "kind": "text",
+        "read": false
+      },
+      {
+        "id": "academic-mail-37",
+        "title": "Thank you",
+        "sender": "Daniel Brooks",
+        "body": "Hi Professor,\n\nThe worksheet made much more sense after our meeting. I realized I was counting new recruits twice in the population equation. Thanks for taking the time.\n\nDaniel",
+        "kind": "text",
+        "read": true
+      },
+      {
+        "id": "academic-mail-38",
+        "title": "Re: Thank you",
+        "sender": "Jotaro Kujo",
+        "body": "Glad that helped.\n\nJ. Kujo",
+        "kind": "text",
+        "outgoing": true,
+        "read": true,
+        "meta": {
+          "to": "Daniel Brooks"
+        }
+      },
+      {
+        "id": "academic-mail-39",
+        "title": "Re: Seminar speaker next month",
+        "sender": "Michael Reed",
+        "body": "Thanks. I've added you to the schedule. Alvarez's paper is in the seminar folder. Dinner is at 6:30 if you're free.\n\nMichael",
+        "kind": "text",
+        "read": true
+      },
+      {
+        "id": "academic-mail-40",
+        "title": "Re: Re: Seminar speaker next month",
+        "sender": "Jotaro Kujo",
+        "body": "I can meet her before the seminar, but I can't make dinner.\n\nJotaro",
+        "kind": "text",
+        "outgoing": true,
+        "read": true,
+        "meta": {
+          "to": "Michael Reed"
+        }
       }
     ],
     "clock": [
