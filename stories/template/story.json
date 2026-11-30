@@ -3,7 +3,7 @@
   "id": "ui-test-phone-v2",
   "title": "捡手机",
   "description": "仅用于界面测试，不含剧情",
-  "revision": 2,
+  "revision": 3,
   "phone": {
     "owner": "空条承太郎",
     "date": "2026-10-25",
@@ -15,7 +15,12 @@
   "installedApps": [
     {
       "id": "appstore",
-      "name": "App Store"
+      "name": "App Store",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
     },
     {
       "id": "wechat",
@@ -37,19 +42,39 @@
     },
     {
       "id": "phone",
-      "name": "電話"
+      "name": "電話",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
     },
     {
       "id": "messages",
-      "name": "メッセージ"
+      "name": "メッセージ",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
     },
     {
       "id": "contacts",
-      "name": "連絡先"
+      "name": "連絡先",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
     },
     {
       "id": "photos",
-      "name": "写真"
+      "name": "写真",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
     },
     {
       "id": "camera",
@@ -62,63 +87,138 @@
     },
     {
       "id": "safari",
-      "name": "Safari"
+      "name": "Safari",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
     },
     {
       "id": "notes",
-      "name": "メモ"
+      "name": "メモ",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
     },
     {
       "id": "calendar",
-      "name": "カレンダー"
+      "name": "カレンダー",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
     },
     {
       "id": "mail",
-      "name": "メール"
+      "name": "メール",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
     },
     {
       "id": "clock",
-      "name": "時計"
+      "name": "時計",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
     },
     {
       "id": "reminders",
-      "name": "リマインダー"
+      "name": "リマインダー",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
     },
     {
       "id": "files",
-      "name": "ファイル"
+      "name": "ファイル",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
     },
     {
       "id": "music",
-      "name": "ミュージック"
+      "name": "ミュージック",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
     },
     {
       "id": "maps",
-      "name": "マップ"
+      "name": "マップ",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
     },
     {
       "id": "weather",
-      "name": "天気"
+      "name": "天気",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
     },
     {
       "id": "wallet",
-      "name": "ウォレット"
+      "name": "ウォレット",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
     },
     {
       "id": "health",
-      "name": "ヘルスケア"
+      "name": "ヘルスケア",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
     },
     {
       "id": "find",
-      "name": "探す"
+      "name": "探す",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
     },
     {
       "id": "calculator",
-      "name": "計算機"
+      "name": "計算機",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
     },
     {
       "id": "settings",
-      "name": "設定"
+      "name": "設定",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
     },
     "qq",
     "weibo",
