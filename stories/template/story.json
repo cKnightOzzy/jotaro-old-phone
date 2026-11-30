@@ -1,13 +1,13 @@
 {
   "scriptVersion": 1,
-  "id": "ui-test-phone-v2",
-  "title": "捡手机",
-  "description": "仅用于界面测试，不含剧情",
-  "revision": 7,
+  "id": "jotaro-life-demo",
+  "title": "空条承太郎 · 2024",
+  "description": "人生模拟测试：1月25日至28日",
+  "revision": 1,
   "phone": {
     "owner": "空条承太郎",
-    "date": "2026-11-30",
-    "time": "09:41",
+    "date": "2024-01-25",
+    "time": "21:10",
     "battery": 94,
     "network": "5G",
     "wallpaper": "ocean"
@@ -25,8 +25,8 @@
     {
       "id": "canvas",
       "name": "Canvas",
-      "installed": true,
-      "visible": true,
+      "installed": false,
+      "visible": false,
       "dock": false,
       "folder": "",
       "icon": ""
@@ -375,9 +375,9 @@
     },
     {
       "id": "line",
-      "name": "line",
-      "installed": false,
-      "visible": false,
+      "name": "LINE",
+      "installed": true,
+      "visible": true,
       "dock": false,
       "folder": "",
       "icon": ""
@@ -466,3437 +466,971 @@
   ],
   "contacts": [
     {
-      "id": "test-contact",
-      "name": "测试联系人",
-      "phone": "",
-      "bio": "这是一条测试内容。"
-    },
-    {
       "id": "wife",
-      "name": "小七",
-      "phone": "",
-      "bio": ""
+      "name": "なな"
     },
     {
-      "id": "acad-laura-bennett",
-      "name": "Laura Bennett",
-      "phone": "",
-      "bio": ""
+      "id": "kakyoin",
+      "name": "花京院典明"
     },
     {
-      "id": "acad-maya-patel",
-      "name": "Maya Patel",
-      "phone": "",
-      "bio": ""
+      "id": "mother",
+      "name": "母さん"
     },
     {
-      "id": "acad-michael-reed",
-      "name": "Michael Reed",
-      "phone": "",
-      "bio": ""
-    },
-    {
-      "id": "acad-noah-williams",
-      "name": "Noah Williams",
-      "phone": "",
-      "bio": ""
-    },
-    {
-      "id": "acad-anne-foster",
-      "name": "Anne Foster",
-      "phone": "",
-      "bio": ""
-    },
-    {
-      "id": "jp-tanaka",
-      "name": "田中 直樹",
-      "phone": "",
-      "bio": ""
-    },
-    {
-      "id": "jp-sato",
-      "name": "佐藤 美咲",
-      "phone": "",
-      "bio": ""
-    },
-    {
-      "id": "jp-yamamoto",
-      "name": "山本 健一",
-      "phone": "",
-      "bio": ""
-    },
-    {
-      "id": "jp-kakyoin",
-      "name": "花京院 典明",
-      "phone": "",
-      "bio": ""
-    },
-    {
-      "id": "oldfriend",
-      "name": "森田 玲",
-      "phone": "",
-      "bio": ""
-    },
-    {
-      "id": "bookfriend",
-      "name": "藤井 澪",
-      "phone": "",
-      "bio": ""
-    },
-    {
-      "id": "baker",
-      "name": "高橋 杏",
-      "phone": "",
-      "bio": ""
-    },
-    {
-      "id": "graduate",
-      "name": "伊藤 遥",
-      "phone": "",
-      "bio": ""
-    },
-    {
-      "id": "assistant",
-      "name": "岡田 蓮",
-      "phone": "",
-      "bio": ""
-    },
-    {
-      "id": "colleague",
-      "name": "西村 真紀",
-      "phone": "",
-      "bio": ""
-    },
-    {
-      "id": "student",
-      "name": "山口 葵",
-      "phone": "",
-      "bio": ""
+      "id": "saeki",
+      "name": "佐伯先生"
     }
   ],
   "chats": [
     {
       "id": "wechat-wife",
       "app": "wechat",
-      "title": "小七",
+      "title": "なな",
       "participants": [
         "owner",
         "wife"
       ],
       "messages": [
         {
-          "id": "wife-msg-1",
-          "body": "你下班顺路买盒鸡蛋",
+          "id": "demo-0",
+          "body": "到家了吗",
+          "time": "2024-01-25 20:48",
           "senderId": "wife"
         },
         {
-          "id": "wife-msg-2",
-          "body": "好。",
+          "id": "demo-1",
+          "body": "今着いた",
+          "time": "2024-01-25 20:51",
           "senderId": "owner"
         },
         {
-          "id": "wife-msg-3",
-          "body": "还有牛奶",
+          "id": "demo-2",
+          "body": "我也是",
+          "time": "2024-01-25 20:51",
           "senderId": "wife"
         },
         {
-          "id": "wife-msg-4",
-          "body": "等下我看看冰箱",
+          "id": "demo-3",
+          "body": "今天好开心",
+          "time": "2024-01-25 20:52",
           "senderId": "wife"
         },
         {
-          "id": "wife-msg-5",
-          "body": "看完一起发。",
+          "id": "demo-4",
+          "body": "俺も",
+          "time": "2024-01-25 20:54",
           "senderId": "owner"
         },
         {
-          "id": "wife-msg-6",
-          "body": "哈哈哈哈哈哈",
+          "id": "demo-5",
+          "body": "太郎 明天见！",
+          "time": "2024-01-25 21:02",
           "senderId": "wife"
         },
         {
-          "id": "wife-msg-7",
-          "body": "没了 就这两个",
-          "senderId": "wife"
-        },
-        {
-          "id": "wife-msg-8",
-          "body": "嗯。",
+          "id": "demo-6",
+          "body": "おやすみ",
+          "time": "2024-01-25 21:03",
           "senderId": "owner"
         },
         {
-          "id": "wife-msg-9",
-          "body": "你拿我充电器了吗",
-          "senderId": "wife"
-        },
-        {
-          "id": "wife-msg-10",
-          "body": "书房桌上。",
-          "senderId": "owner"
-        },
-        {
-          "id": "wife-msg-11",
-          "body": "那是你的",
-          "senderId": "wife"
-        },
-        {
-          "id": "wife-msg-12",
-          "body": "先用。",
-          "senderId": "owner"
-        },
-        {
-          "id": "wife-msg-13",
-          "body": "我的呢",
-          "senderId": "wife"
-        },
-        {
-          "id": "wife-msg-14",
-          "body": "我包里。",
-          "senderId": "owner"
-        },
-        {
-          "id": "wife-msg-15",
-          "body": "空条承太郎",
-          "senderId": "wife"
-        },
-        {
-          "id": "wife-msg-16",
-          "body": "回去给你。",
-          "senderId": "owner"
-        },
-        {
-          "id": "life-1",
-          "time": "2008-07-19 02:13",
-          "senderId": "owner",
-          "body": "どっちがいい。"
-        },
-        {
-          "id": "life-2",
-          "time": "2008-07-19 02:14",
-          "senderId": "owner",
-          "body": "魚の磁石。表と裏。"
-        },
-        {
-          "id": "life-3",
-          "time": "2008-07-19 02:16",
+          "id": "demo-16",
+          "body": "太郎",
+          "time": "2024-01-26 10:38",
           "senderId": "wife",
-          "body": "同じ魚じゃん。裏のほう。"
+          "hidden": true
         },
         {
-          "id": "life-4",
-          "time": "2011-04-09 15:45",
+          "id": "demo-17",
+          "body": "你今天干嘛",
+          "time": "2024-01-26 10:38",
           "senderId": "wife",
-          "body": "15:43の写真、お気に入りにした。床に這いつくばってる教授。"
+          "hidden": true
         },
         {
-          "id": "life-5",
-          "time": "2011-04-09 15:47",
+          "id": "demo-18",
+          "body": "特に予定ないけど",
+          "time": "2024-01-26 10:39",
           "senderId": "owner",
-          "body": "まだ教授じゃない。ネジは見つかった。"
+          "hidden": true
         },
         {
-          "id": "life-6",
-          "time": "2013-06-12 18:04",
+          "id": "demo-19",
+          "body": "那要不要出来玩",
+          "time": "2024-01-26 10:40",
           "senderId": "wife",
-          "body": "来月、金沢で展示見て、ずっと文通してた友達にも会うよ。一人で行く。"
+          "hidden": true
         },
         {
-          "id": "life-7",
-          "time": "2013-06-12 18:07",
-          "senderId": "owner",
-          "body": "わかった。"
-        },
-        {
-          "id": "life-8",
-          "time": "2013-07-03 20:10",
-          "senderId": "owner",
-          "body": "友達にも会うのか。なぜ先に言わなかった。"
-        },
-        {
-          "id": "life-9",
-          "time": "2013-07-03 20:12",
+          "id": "demo-20",
+          "body": "我想去那个书店",
+          "time": "2024-01-26 10:41",
           "senderId": "wife",
-          "body": "先月言った。あなたがお湯沸くの見てた日。"
+          "hidden": true
         },
         {
-          "id": "life-10",
-          "time": "2015-09-18 11:20",
+          "id": "demo-29",
+          "body": "いいよ。何時？",
+          "time": "2024-01-26 10:43",
           "senderId": "owner",
-          "body": "出張が延びた。週末の予約は来週に変えた。"
+          "hidden": true
         },
         {
-          "id": "life-11",
-          "time": "2015-09-18 11:31",
+          "id": "demo-30",
+          "body": "两点！",
+          "time": "2024-01-26 10:44",
           "senderId": "wife",
-          "body": "変更する前に私に聞いてほしかった。私の予定でもあるんだから。"
+          "hidden": true
         },
         {
-          "id": "life-12",
-          "time": "2015-09-24 16:10",
+          "id": "demo-32",
+          "body": "昨天买的书我开始看了",
+          "time": "2024-01-27 09:15",
           "senderId": "wife",
-          "body": "何時に着く？"
+          "hidden": true
         },
         {
-          "id": "life-13",
-          "time": "2015-09-24 16:20",
+          "id": "demo-33",
+          "body": "早いな",
+          "time": "2024-01-27 09:20",
           "senderId": "owner",
-          "body": "六時。先に聞きたい。今夜は予定があるか。"
+          "hidden": true
         },
         {
-          "id": "life-14",
-          "time": "2017-08-14 10:03",
+          "id": "demo-34",
+          "body": "夕方なら行ける",
+          "time": "2024-01-26 10:43",
           "senderId": "owner",
-          "body": "岩礁の露出時間と潮位の関係は、静止画だけでは伝わりにくい。観察者の位置も影響する。"
+          "hidden": true
         },
         {
-          "id": "life-15",
-          "time": "2017-08-14 10:05",
+          "id": "demo-35",
+          "body": "好啊 晚点见",
+          "time": "2024-01-26 10:44",
           "senderId": "wife",
-          "body": "次の写真そのまま見せてよ。長々説明されても波が来たのわかんなかった。"
+          "hidden": true
         },
         {
-          "id": "life-16",
-          "time": "2017-09-12 12:10",
-          "senderId": "owner",
-          "body": "学生が当てた。"
-        },
-        {
-          "id": "life-17",
-          "time": "2017-09-12 12:11",
+          "id": "demo-37",
+          "body": "昨天买的书我开始看了",
+          "time": "2024-01-27 09:15",
           "senderId": "wife",
-          "body": "次の写真見せた？"
+          "hidden": true
         },
         {
-          "id": "life-18",
-          "time": "2017-09-12 12:12",
+          "id": "demo-38",
+          "body": "早いな",
+          "time": "2024-01-27 09:20",
           "senderId": "owner",
-          "body": "最後に見せた。"
+          "hidden": true
         },
         {
-          "id": "life-19",
-          "time": "2018-02-06 21:02",
+          "id": "demo-39",
+          "body": "今日は勉強する",
+          "time": "2024-01-26 10:43",
           "senderId": "owner",
-          "body": "『この前の分』とはどれだ。"
+          "hidden": true
         },
         {
-          "id": "life-20",
-          "time": "2018-02-06 21:05",
+          "id": "demo-40",
+          "body": "好 那改天吧",
+          "time": "2024-01-26 10:44",
           "senderId": "wife",
-          "body": "思い出せないなら私のおごりってことで。"
+          "hidden": true
         },
         {
-          "id": "life-21",
-          "time": "2018-02-09 19:01",
-          "senderId": "owner",
-          "body": "やはりわからん。"
-        },
-        {
-          "id": "life-22",
-          "time": "2018-02-09 19:03",
+          "id": "demo-42",
+          "body": "你昨天学得怎么样",
+          "time": "2024-01-27 09:15",
           "senderId": "wife",
-          "body": "じゃあ私のおごり。"
+          "hidden": true
         },
         {
-          "id": "life-23",
-          "time": "2019-03-11 22:01",
+          "id": "demo-43",
+          "body": "まあまあ",
+          "time": "2024-01-27 09:20",
+          "senderId": "owner",
+          "hidden": true
+        },
+        {
+          "id": "demo-48",
+          "body": "早",
+          "time": "2024-01-28 10:00",
           "senderId": "wife",
-          "body": "応募書類、印刷ありがとう。あの段落は戻した。あれが書きたかったから。"
+          "hidden": true
         },
         {
-          "id": "life-24",
-          "time": "2019-03-11 22:08",
+          "id": "demo-49",
+          "body": "おはよう",
+          "time": "2024-01-28 10:05",
           "senderId": "owner",
-          "body": "了解した。"
+          "hidden": true
+        },
+        {
+          "id": "demo-50",
+          "body": "今天好冷啊",
+          "time": "2024-01-28 10:06",
+          "senderId": "wife",
+          "hidden": true
         }
       ]
     },
     {
-      "id": "academic-sms-0",
-      "app": "messages",
-      "title": "Laura Bennett",
+      "id": "line-kakyoin",
+      "app": "line",
+      "title": "花京院典明",
       "participants": [
         "owner",
-        "acad-laura-bennett"
+        "kakyoin"
       ],
       "messages": [
         {
-          "id": "acad-sms-0-0",
-          "body": "Found the boots. They were in the teaching lab fridge room.",
-          "senderId": "acad-laura-bennett"
+          "id": "demo-7",
+          "body": "出願終わった？",
+          "time": "2024-01-25 19:10",
+          "senderId": "kakyoin"
         },
         {
-          "id": "acad-sms-0-1",
-          "body": "Why?",
+          "id": "demo-8",
+          "body": "あと一校",
+          "time": "2024-01-25 19:18",
           "senderId": "owner"
         },
         {
-          "id": "acad-sms-0-2",
-          "body": "Excellent question.",
-          "senderId": "acad-laura-bennett"
+          "id": "demo-9",
+          "body": "頑張れー",
+          "time": "2024-01-25 19:20",
+          "senderId": "kakyoin"
         },
         {
-          "id": "acad-sms-0-3",
-          "body": "Also your coffee is still in the microwave.",
-          "senderId": "acad-laura-bennett"
+          "id": "demo-21",
+          "body": "昨日のやつ見た？",
+          "time": "2024-01-26 09:24",
+          "senderId": "kakyoin",
+          "hidden": true
         },
         {
-          "id": "acad-sms-0-4",
-          "body": "Throw it out.",
-          "senderId": "owner"
+          "id": "demo-22",
+          "body": "まだ",
+          "time": "2024-01-26 09:31",
+          "senderId": "owner",
+          "hidden": true
         },
         {
-          "id": "acad-sms-4-0",
-          "body": "The wind is getting worse out here.",
-          "senderId": "acad-laura-bennett"
+          "id": "demo-23",
+          "body": "あとで送る",
+          "time": "2024-01-26 09:32",
+          "senderId": "kakyoin",
+          "hidden": true
         },
         {
-          "id": "acad-sms-4-1",
-          "body": "Cancel the shore lab. I'll notify the students.",
-          "senderId": "owner"
+          "id": "demo-51",
+          "body": "夏帰ってくる？",
+          "time": "2024-01-28 09:30",
+          "senderId": "kakyoin",
+          "hidden": true
         },
         {
-          "id": "acad-sms-4-2",
-          "body": "Will do. I'll tell the TAs.",
-          "senderId": "acad-laura-bennett"
+          "id": "demo-52",
+          "body": "たぶん",
+          "time": "2024-01-28 09:42",
+          "senderId": "owner",
+          "hidden": true
         }
       ]
     },
     {
-      "id": "academic-sms-1",
-      "app": "messages",
-      "title": "Maya Patel",
+      "id": "line-mother",
+      "app": "line",
+      "title": "母さん",
       "participants": [
         "owner",
-        "acad-maya-patel"
+        "mother"
       ],
       "messages": [
         {
-          "id": "acad-sms-1-0",
-          "body": "I'm outside 314 but it's locked. Are we meeting in your office?",
-          "senderId": "acad-maya-patel"
+          "id": "demo-10",
+          "body": "帰ったら連絡してね",
+          "time": "2024-01-25 18:05",
+          "senderId": "mother"
         },
         {
-          "id": "acad-sms-1-1",
-          "body": "312. My mistake.",
+          "id": "demo-11",
+          "body": "帰った",
+          "time": "2024-01-25 20:52",
           "senderId": "owner"
         },
         {
-          "id": "acad-sms-1-2",
-          "body": "Ah got it!",
-          "senderId": "acad-maya-patel"
+          "id": "demo-44",
+          "body": "ちゃんと朝ご飯食べてね",
+          "time": "2024-01-27 08:20",
+          "senderId": "mother",
+          "hidden": true
         },
         {
-          "id": "acad-sms-5-0",
-          "body": "The freezer alarm went off. I'm in the lab now.",
-          "senderId": "acad-maya-patel"
-        },
-        {
-          "id": "acad-sms-5-1",
-          "body": "Keep the door closed. What's the display reading?",
-          "senderId": "owner"
-        },
-        {
-          "id": "acad-sms-5-2",
-          "body": "-17.8 and dropping again.",
-          "senderId": "acad-maya-patel"
-        },
-        {
-          "id": "acad-sms-5-3",
-          "body": "Call facilities and log the reading. I'll be there in ten minutes.",
-          "senderId": "owner"
+          "id": "demo-45",
+          "body": "食った",
+          "time": "2024-01-27 08:35",
+          "senderId": "owner",
+          "hidden": true
         }
       ]
     },
     {
-      "id": "academic-sms-2",
-      "app": "messages",
-      "title": "Michael Reed",
+      "id": "line-saeki",
+      "app": "line",
+      "title": "佐伯先生",
       "participants": [
         "owner",
-        "acad-michael-reed"
+        "saeki"
       ],
       "messages": [
         {
-          "id": "acad-sms-2-0",
-          "body": "Are you coming to the faculty meeting or should I eat your sandwich",
-          "senderId": "acad-michael-reed"
+          "id": "demo-24",
+          "body": "先日の資料、メールで送りました。",
+          "time": "2024-01-26 09:10",
+          "senderId": "saeki",
+          "hidden": true
         },
         {
-          "id": "acad-sms-2-1",
-          "body": "I'm coming.",
-          "senderId": "owner"
-        },
-        {
-          "id": "acad-sms-2-2",
-          "body": "That wasn't an answer to the second part",
-          "senderId": "acad-michael-reed"
-        },
-        {
-          "id": "acad-sms-2-3",
-          "body": "Don't touch it.",
-          "senderId": "owner"
-        },
-        {
-          "id": "acad-sms-6-0",
-          "body": "Did you submit your course schedule yet",
-          "senderId": "acad-michael-reed"
-        },
-        {
-          "id": "acad-sms-6-1",
-          "body": "Yes.",
-          "senderId": "owner"
-        },
-        {
-          "id": "acad-sms-6-2",
-          "body": "How",
-          "senderId": "acad-michael-reed"
-        },
-        {
-          "id": "acad-sms-6-3",
-          "body": "Emailed Anne.",
-          "senderId": "owner"
-        },
-        {
-          "id": "acad-sms-6-4",
-          "body": "Right. Of course.",
-          "senderId": "acad-michael-reed"
-        }
-      ]
-    },
-    {
-      "id": "academic-sms-3",
-      "app": "messages",
-      "title": "Noah Williams",
-      "participants": [
-        "owner",
-        "acad-noah-williams"
-      ],
-      "messages": [
-        {
-          "id": "acad-sms-3-0",
-          "body": "The projector isn't picking up the laptop in 204.",
-          "senderId": "acad-noah-williams"
-        },
-        {
-          "id": "acad-sms-3-1",
-          "body": "Try the HDMI input on the wall panel.",
-          "senderId": "owner"
-        },
-        {
-          "id": "acad-sms-3-2",
-          "body": "That worked. Thanks!",
-          "senderId": "acad-noah-williams"
-        }
-      ]
-    },
-    {
-      "id": "academic-sms-7",
-      "app": "messages",
-      "title": "Anne Foster",
-      "participants": [
-        "owner",
-        "acad-anne-foster"
-      ],
-      "messages": [
-        {
-          "id": "acad-sms-7-0",
-          "body": "Your 2 pm advisee is at the department office. Should I send her upstairs?",
-          "senderId": "acad-anne-foster"
-        },
-        {
-          "id": "acad-sms-7-1",
-          "body": "Yes, thank you.",
-          "senderId": "owner"
-        },
-        {
-          "id": "acad-sms-7-2",
-          "body": "Sent her up.",
-          "senderId": "acad-anne-foster"
-        }
-      ]
-    },
-    {
-      "id": "chat-jp-tanaka",
-      "app": "messages",
-      "title": "田中 直樹",
-      "participants": [
-        "owner",
-        "jp-tanaka"
-      ],
-      "messages": [
-        {
-          "id": "jp-tanaka-msg-0",
-          "body": "空条先生、先日の塩分データを拝見しました。Site B の値について少しお話しできますか。",
-          "senderId": "jp-tanaka"
-        },
-        {
-          "id": "jp-tanaka-msg-1",
-          "body": "月曜の16時なら空いています。降雨量の記録も送ります。",
-          "senderId": "owner"
-        },
-        {
-          "id": "jp-tanaka-msg-2",
-          "body": "ありがとうございます。こちらでも採水時刻を確認しておきます。",
-          "senderId": "jp-tanaka"
-        },
-        {
-          "id": "jp-tanaka-msg-3",
-          "body": "お願いします。",
-          "senderId": "owner"
-        },
-        {
-          "id": "jp-tanaka-msg-4",
-          "body": "共有フォルダに比較用のデータを追加しました。",
-          "senderId": "jp-tanaka"
-        },
-        {
-          "id": "jp-tanaka-msg-5",
-          "body": "確認しました。火曜にこちらの分を送ります。",
-          "senderId": "owner"
-        }
-      ]
-    },
-    {
-      "id": "chat-jp-sato",
-      "app": "messages",
-      "title": "佐藤 美咲",
-      "participants": [
-        "owner",
-        "jp-sato"
-      ],
-      "messages": [
-        {
-          "id": "jp-sato-msg-0",
-          "body": "空条先生、火曜のお昼は空いていますか？",
-          "senderId": "jp-sato"
-        },
-        {
-          "id": "jp-sato-msg-1",
-          "body": "12時半なら。",
-          "senderId": "owner"
-        },
-        {
-          "id": "jp-sato-msg-2",
-          "body": "では学内のカフェで。例の学生発表の件も相談させてください。",
-          "senderId": "jp-sato"
-        },
-        {
-          "id": "jp-sato-msg-3",
-          "body": "わかりました。",
-          "senderId": "owner"
-        },
-        {
-          "id": "jp-sato-msg-4",
-          "body": "カフェ、今日は奥の席が空いてます。",
-          "senderId": "jp-sato"
-        },
-        {
-          "id": "jp-sato-msg-5",
-          "body": "今行きます。",
-          "senderId": "owner"
-        }
-      ]
-    },
-    {
-      "id": "chat-jp-yamamoto",
-      "app": "messages",
-      "title": "山本 健一",
-      "participants": [
-        "owner",
-        "jp-yamamoto"
-      ],
-      "messages": [
-        {
-          "id": "jp-yamamoto-msg-0",
-          "body": "春学期のセミナーですが、沿岸生態系の回復をテーマにするのはいかがでしょう。",
-          "senderId": "jp-yamamoto"
-        },
-        {
-          "id": "jp-yamamoto-msg-1",
-          "body": "いいと思います。木曜に候補者を確認しましょう。",
-          "senderId": "owner"
-        },
-        {
-          "id": "jp-yamamoto-msg-2",
-          "body": "9時半で大丈夫ですか。",
-          "senderId": "jp-yamamoto"
-        },
-        {
-          "id": "jp-yamamoto-msg-3",
-          "body": "はい。",
-          "senderId": "owner"
-        },
-        {
-          "id": "jp-yamamoto-msg-4",
-          "body": "候補者のリストをメールしました。",
-          "senderId": "jp-yamamoto"
-        },
-        {
-          "id": "jp-yamamoto-msg-5",
-          "body": "受け取りました。",
-          "senderId": "owner"
-        }
-      ]
-    },
-    {
-      "id": "chat-jp-kakyoin",
-      "app": "messages",
-      "title": "花京院 典明",
-      "participants": [
-        "owner",
-        "jp-kakyoin"
-      ],
-      "messages": [
-        {
-          "id": "jp-kakyoin-msg-0",
-          "body": "承太郎、土曜空いてる？",
-          "senderId": "jp-kakyoin"
-        },
-        {
-          "id": "jp-kakyoin-msg-1",
-          "body": "午後なら。",
-          "senderId": "owner"
-        },
-        {
-          "id": "jp-kakyoin-msg-2",
-          "body": "コーヒーでもどうだ。前に話してた店、まだ行ってないだろ。",
-          "senderId": "jp-kakyoin"
-        },
-        {
-          "id": "jp-kakyoin-msg-3",
-          "body": "15時でいいか。",
-          "senderId": "owner"
-        },
-        {
-          "id": "jp-kakyoin-msg-4",
-          "body": "いいよ。今度はちゃんと休めよ。",
-          "senderId": "jp-kakyoin"
-        },
-        {
-          "id": "jp-kakyoin-msg-5",
-          "body": "余計なお世話だ。",
-          "senderId": "owner"
-        },
-        {
-          "id": "jp-kakyoin-msg-6",
-          "body": "ところで水槽のフィルター、交換した？",
-          "senderId": "jp-kakyoin"
-        },
-        {
-          "id": "jp-kakyoin-msg-7",
-          "body": "まだだ。",
-          "senderId": "owner"
-        },
-        {
-          "id": "jp-kakyoin-msg-8",
-          "body": "先週もそう言ってたぞ。",
-          "senderId": "jp-kakyoin"
-        },
-        {
-          "id": "jp-kakyoin-msg-9",
-          "body": "土曜に見る。",
-          "senderId": "owner"
-        },
-        {
-          "id": "life-54",
-          "time": "2024-05-04 15:00",
+          "id": "demo-25",
+          "body": "ありがとうございます。確認します。",
+          "time": "2024-01-26 09:35",
           "senderId": "owner",
-          "body": "明日、家の片付けを手伝ってもらえるか。"
-        },
-        {
-          "id": "life-55",
-          "time": "2024-05-05 20:00",
-          "senderId": "jp-kakyoin",
-          "body": "次は最初から呼べ。唐揚げは二人前で正解だった。"
-        },
-        {
-          "id": "life-56",
-          "time": "2026-10-18 10:00",
-          "senderId": "owner",
-          "body": "昨夜の録音だ。"
-        },
-        {
-          "id": "life-57",
-          "time": "2026-10-18 10:02",
-          "senderId": "jp-kakyoin",
-          "body": "ほぼお前の歌声しか聞こえない。"
-        }
-      ]
-    },
-    {
-      "id": "life-25",
-      "app": "messages",
-      "title": "森田 玲",
-      "participants": [
-        "owner",
-        "oldfriend"
-      ],
-      "messages": [
-        {
-          "id": "life-26",
-          "time": "2006-05-08 18:00",
-          "senderId": "oldfriend",
-          "body": "今度こそ時間どおり来いよ。"
-        },
-        {
-          "id": "life-27",
-          "time": "2026-06-12 20:12",
-          "senderId": "oldfriend",
-          "body": "今日、俺も実は話したいことがあった。"
-        },
-        {
-          "id": "life-28",
-          "time": "2026-06-12 20:14",
-          "senderId": "owner",
-          "body": "今電話していいか。"
-        },
-        {
-          "id": "life-29",
-          "time": "2026-08-02 21:00",
-          "senderId": "oldfriend",
-          "body": "卵どうなった？"
-        },
-        {
-          "id": "life-30",
-          "time": "2026-08-02 21:18",
-          "senderId": "owner",
-          "body": "食えるようになった。"
-        },
-        {
-          "id": "life-31",
-          "time": "2026-09-10 18:15",
-          "senderId": "oldfriend",
-          "body": "陶芸、19時。今週は逃げるな。"
-        },
-        {
-          "id": "life-32",
-          "time": "2026-09-24 12:20",
-          "senderId": "owner",
-          "body": "もう一人連れて行ってもいいか。"
-        },
-        {
-          "id": "life-33",
-          "time": "2026-10-09 23:12",
-          "senderId": "owner",
-          "body": "今日、西村に実験室の予約を見せられた。俺が返信していなかった。学生の前で予定を変えるなと言った直後だった。しかもその学生が予約表の見方を教えてくれた。"
-        },
-        {
-          "id": "life-34",
-          "time": "2026-10-10 08:20",
-          "senderId": "oldfriend",
-          "body": "お前もちゃんと謝れよ。"
-        },
-        {
-          "id": "life-35",
-          "time": "2026-11-21 19:00",
-          "senderId": "owner",
-          "body": "三か月、時々家を見てもらえるか。"
-        },
-        {
-          "id": "life-36",
-          "time": "2026-11-21 19:40",
-          "senderId": "oldfriend",
-          "body": "鍵渡せ。"
-        }
-      ]
-    },
-    {
-      "id": "life-37",
-      "app": "messages",
-      "title": "藤井 澪",
-      "participants": [
-        "owner",
-        "bookfriend"
-      ],
-      "messages": [
-        {
-          "id": "life-38",
-          "time": "2025-03-04 10:00",
-          "senderId": "bookfriend",
-          "body": "七ちゃんに貸した本、もし見つかったら。急ぎじゃないです。"
-        },
-        {
-          "id": "life-39",
-          "time": "2025-03-06 20:20",
-          "senderId": "owner",
-          "body": "見つかった。二ページ書き込みがある。"
-        },
-        {
-          "id": "life-40",
-          "time": "2025-03-06 20:30",
-          "senderId": "bookfriend",
-          "body": "あの子、私にはナナ先生って呼ばれてたんですよ。"
-        },
-        {
-          "id": "life-41",
-          "time": "2025-04-02 17:00",
-          "senderId": "bookfriend",
-          "body": "古書店に新しい棚ができてました。"
-        },
-        {
-          "id": "life-42",
-          "time": "2025-04-03 09:20",
-          "senderId": "owner",
-          "body": "海図の本が入っている。"
-        }
-      ]
-    },
-    {
-      "id": "life-43",
-      "app": "messages",
-      "title": "高橋 杏",
-      "participants": [
-        "owner",
-        "baker"
-      ],
-      "messages": [
-        {
-          "id": "life-44",
-          "time": "2025-08-02 10:00",
-          "senderId": "baker",
-          "body": "あの焼き型、使わせてもらってもいい？"
-        },
-        {
-          "id": "life-45",
-          "time": "2025-08-02 12:00",
-          "senderId": "owner",
-          "body": "玄関に置いておく。"
-        },
-        {
-          "id": "life-46",
-          "time": "2025-08-16 11:00",
-          "senderId": "baker",
-          "body": "また忘れたでしょ。"
-        },
-        {
-          "id": "life-47",
-          "time": "2025-08-16 11:20",
-          "senderId": "owner",
-          "body": "すまん。"
-        },
-        {
-          "id": "life-48",
-          "time": "2025-11-02 18:00",
-          "senderId": "baker",
-          "body": "第一号、真っ黒になった。"
-        },
-        {
-          "id": "life-49",
-          "time": "2025-11-02 18:17",
-          "senderId": "owner",
-          "body": "温度が高い。あいつも二回目でできた。"
-        }
-      ]
-    },
-    {
-      "id": "life-50",
-      "app": "messages",
-      "title": "伊藤 遥",
-      "participants": [
-        "owner",
-        "graduate"
-      ],
-      "messages": [
-        {
-          "id": "life-51",
-          "time": "2026-03-18 10:00",
-          "senderId": "graduate",
-          "body": "先生、この護岸は旧スライドの分類とは違います。現地で撮った写真をメールします。"
-        },
-        {
-          "id": "life-52",
-          "time": "2026-04-21 14:00",
-          "senderId": "graduate",
-          "body": "現場の住民説明、どう進めたらいいでしょう。"
-        },
-        {
-          "id": "life-53",
-          "time": "2026-04-21 15:00",
-          "senderId": "owner",
-          "body": "そこは君のほうが詳しい。俺ならまず聞く。"
+          "hidden": true
         }
       ]
     }
   ],
   "content": {
-    "phone": [
-      {
-        "id": "life-95",
-        "title": "森田 玲",
-        "body": "発信・3分",
-        "time": "2026-06-12 20:15",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "life-96",
-        "title": "森田 玲",
-        "body": "発信・47分",
-        "time": "2026-06-12 20:19",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "life-97",
-        "title": "花京院 典明",
-        "body": "発信・12分",
-        "time": "2024-05-04 15:10",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "contacts": [],
-    "photos": [],
-    "camera": [],
     "safari": [
       {
-        "id": "life-88",
-        "title": "水族館ショップ",
-        "body": "営業時間 10:00–18:00。磁石売場は出口側。",
-        "time": "2008-07-19 02:10",
-        "kind": "text",
-        "meta": {}
+        "id": "demo-12",
+        "title": "书店 营业时间",
+        "body": "検索履歴",
+        "time": "2024-01-25 17:40"
       },
       {
-        "id": "life-89",
-        "title": "6分で作る卵料理",
-        "body": "再生履歴：7回",
-        "time": "2026-08-01 20:00",
-        "kind": "text",
-        "meta": {}
+        "id": "demo-27",
+        "title": "ハゼ テッポウエビ 共生",
+        "body": "検索履歴",
+        "time": "2024-01-26 09:45",
+        "hidden": true
       },
       {
-        "id": "life-90",
-        "title": "堤岸閉鎖について・地域掲示板",
-        "body": "投稿：水曜の公聴会は何時に終わりますか？",
-        "time": "2026-09-16 22:20",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "life-91",
-        "title": "公聴会会場からの帰りのバス",
-        "body": "最終便と乗換を確認",
-        "time": "2026-09-16 22:25",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "life-92",
-        "title": "地方ラジオ・リクエスト番組",
-        "body": "保存済み放送一覧",
-        "time": "2026-10-02 02:00",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "life-93",
-        "title": "交通情報・朝の電話コーナー",
-        "body": "早朝授業についての学生の電話。共有済み。",
-        "time": "2026-10-07 02:00",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "life-94",
-        "title": "訪問先の冬の交通",
-        "body": "路線図・冬季運行案内",
-        "time": "2026-11-20 22:00",
-        "kind": "text",
-        "meta": {}
+        "id": "demo-46",
+        "title": "英語 リスニング 練習",
+        "body": "検索履歴",
+        "time": "2024-01-27 08:40",
+        "hidden": true
       }
     ],
     "notes": [
       {
-        "id": "life-80",
-        "title": "振込",
-        "body": "摘要：この前の分。金額の理由は不明。",
-        "time": "2018-02-06 21:00",
-        "kind": "text",
-        "meta": {}
+        "id": "demo-13",
+        "title": "出願",
+        "body": "推薦状の確認\n英語の成績送付",
+        "time": "2024-01-25 21:05"
       },
       {
-        "id": "life-81",
-        "title": "買い物（共有）",
-        "body": "卵\n牛乳",
-        "time": "2022-02-01 10:00",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "life-82",
-        "title": "買い物（共有）",
-        "body": "卵\n牛乳\n塩",
-        "time": "2024-05-06 10:00",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "life-83",
-        "title": "4107",
-        "body": "洗濯機修理受付番号",
-        "time": "2026-05-02 12:00",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "life-84",
-        "title": "卵",
-        "body": "弱火。先に全部用意する。フライ返しはもう買わない。",
-        "time": "2026-08-01 21:00",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "life-85",
-        "title": "堤岸・返信下書き",
-        "body": "閉鎖による観測への影響だけでなく、通行する住民の代替経路も示す必要がある。そもそも調査期間が短すぎる。",
-        "time": "2026-09-16 22:00",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "life-86",
-        "title": "訪問研究・申請下書き",
-        "body": "送信前。三か月家を空ける手配を確認する。",
-        "time": "2026-10-15 20:00",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "life-87",
-        "title": "出発前",
-        "body": "新しい場所の近くで泳げる所\n到着したら母に電話",
-        "time": "2026-11-22 10:00",
-        "kind": "text",
-        "meta": {}
+        "id": "demo-54",
+        "title": "大学比較",
+        "body": "研究室と寮を調べる",
+        "time": "2024-01-28 09:45",
+        "hidden": true
       }
     ],
     "calendar": [
       {
-        "id": "jotaro-cal-10-26-0830",
-        "title": "Lab 4 データ確認",
-        "body": "Site B: 12.4 ppt。原記録と降雨量を照合。",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-10-26 08:30",
-        "meta": {}
+        "id": "demo-14",
+        "title": "記念日",
+        "body": "1月25日",
+        "time": "2024-01-25 21:08"
       },
       {
-        "id": "jotaro-cal-10-26-1000",
-        "title": "BIO 241 — Lecture",
-        "body": "Estuarine gradients & freshwater input",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-10-26 10:00",
-        "meta": {}
+        "id": "demo-31",
+        "title": "14:00 ななと本屋",
+        "body": "予定",
+        "time": "2024-01-26 10:45",
+        "hidden": true
       },
       {
-        "id": "jotaro-cal-10-26-1330",
-        "title": "Office Hours",
-        "body": "Science Building 312",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-10-26 13:30",
-        "meta": {}
+        "id": "demo-36",
+        "title": "17:00 ななと本屋",
+        "body": "予定",
+        "time": "2024-01-26 10:45",
+        "hidden": true
       },
       {
-        "id": "jotaro-cal-10-26-1720",
-        "title": "クリーニング受取",
-        "body": "コート。引換券。",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-10-26 17:20",
-        "meta": {}
+        "id": "demo-41",
+        "title": "英語の勉強",
+        "body": "予定",
+        "time": "2024-01-26 10:45",
+        "hidden": true
+      }
+    ],
+    "reminders": [
+      {
+        "id": "demo-15",
+        "title": "英語の問題集",
+        "body": "p.32–45",
+        "time": "2024-01-25 21:09"
       },
       {
-        "id": "jotaro-cal-10-27-0900",
-        "title": "Estuary Project — Data Meeting",
-        "body": "Maya: updated figures",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-10-27 09:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-10-27-1400",
-        "title": "査読コメント提出",
-        "body": "添付ファイル確認",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-10-27 14:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-10-27-1830",
-        "title": "車両点検の予約",
+        "id": "demo-28",
+        "title": "佐伯先生の資料を読む",
         "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-10-27 18:30",
-        "meta": {}
+        "time": "2024-01-26 09:50",
+        "hidden": true
       },
       {
-        "id": "jotaro-cal-10-28-1000",
-        "title": "BIO 241 — Lecture",
-        "body": "Sampling design",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-10-28 10:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-10-28-1215",
-        "title": "学科ミーティング",
-        "body": "Spring scheduling",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-10-28 12:15",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-10-28-1530",
-        "title": "Lab 4 採点",
-        "body": "Figure 2",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-10-28 15:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-10-28-1900",
-        "title": "食料品",
-        "body": "コーヒー、卵、米、洗剤",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-10-28 19:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-10-29-0800",
-        "title": "Field Station",
-        "body": "Conductivity probe、予備電池",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-10-29 08:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-10-29-1300",
-        "title": "Michael — Manuscript Call",
-        "body": "Methods / reviewer response",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-10-29 13:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-10-29-1630",
-        "title": "歯科予約の変更",
+        "id": "demo-47",
+        "title": "コンタクト買う",
         "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-10-29 16:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-10-30-0900",
-        "title": "BIO 241 — Data Workshop",
-        "body": "Shore lab の代替。Lab 4 field notes。",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-10-30 09:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-10-30-1400",
-        "title": "Lab 4 採点・返却",
-        "body": "Canvas rubric",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-10-30 14:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-10-30-1745",
-        "title": "郵便局",
-        "body": "書類発送、書留受取",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-10-30 17:45",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-10-31-1030",
-        "title": "車両点検",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-10-31 10:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-10-31-1600",
-        "title": "水槽メンテナンス",
-        "body": "換水、フィルター確認",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-10-31 16:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-01-1800",
-        "title": "翌週の講義準備",
-        "body": "Food webs",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-01 18:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-02-1000",
-        "title": "BIO 241 — Lecture",
-        "body": "Marine food webs",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-02 10:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-02-1330",
-        "title": "Office Hours",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-02 13:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-02-1600",
-        "title": "Research Budget Review",
-        "body": "Field supplies",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-02 16:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-03-0830",
-        "title": "Field Sampling — Site A/B",
-        "body": "潮汐確認、反復試料、水温",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-03 08:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-03-1430",
-        "title": "Maya — Thesis Check-in",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-03 14:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-03-1815",
-        "title": "薬局",
-        "body": "日用品、絆創膏",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-03 18:15",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-04-1000",
-        "title": "BIO 241 — Lecture",
-        "body": "Trophic cascades",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-04 10:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-04-1200",
-        "title": "Faculty Search Lunch",
-        "body": "13:00 research talk",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-04 12:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-04-1530",
-        "title": "Manuscript Revision",
-        "body": "Figure 3 legend",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-04 15:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-05-0900",
-        "title": "Graduate Seminar",
-        "body": "Coastal disturbance",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-05 09:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-05-1130",
-        "title": "Equipment Order",
-        "body": "校正液、採水瓶、ラベル",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-05 11:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-05-1700",
-        "title": "管理会社へ連絡",
-        "body": "台所の水漏れ",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-05 17:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-06-0900",
-        "title": "BIO 241 — Lab",
-        "body": "Plankton identification",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-06 09:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-06-1300",
-        "title": "Anne — Grant Meeting",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-06 13:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-06-1600",
-        "title": "推薦状提出",
-        "body": "提出確認",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-06 16:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-07-0900",
-        "title": "修理立会い",
-        "body": "台所の蛇口、12時まで",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-07 09:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-07-1530",
-        "title": "図書館返却",
-        "body": "ILL 2冊",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-07 15:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-08-1100",
-        "title": "家族に電話",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-08 11:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-08-1830",
-        "title": "洗濯",
-        "body": "実験着は別",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-08 18:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-09-1000",
-        "title": "BIO 241 — Lecture",
-        "body": "Marine biodiversity",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-09 10:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-09-1330",
-        "title": "Office Hours",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-09 13:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-09-1630",
-        "title": "Lab 5 課題公開",
-        "body": "Identification key",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-09 16:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-10-0900",
-        "title": "Manuscript Revision",
-        "body": "Michael の修正、Figure 3",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-10 09:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-10-1300",
-        "title": "Noah — Research Meeting",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-10 13:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-10-1730",
-        "title": "歯科",
-        "body": "定期検診",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-10 17:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-11-1400",
-        "title": "研究時間",
-        "body": "会議不可",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-11 14:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-12-0930",
-        "title": "Coastal Ecology Seminar",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-12 09:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-12-1500",
-        "title": "Lab Safety Training",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-12 15:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-13-0900",
-        "title": "BIO 241 — Lab",
-        "body": "Biodiversity survey",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-13 09:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-13-1400",
-        "title": "Grant Draft — Internal Deadline",
-        "body": "Anne にPDF送付",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-13 14:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-14-1100",
-        "title": "冬用タイヤ確認",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-14 11:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-15-1900",
-        "title": "請求書・経費精算",
-        "body": "走行距離、駐車料金、領収書",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-15 19:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-16-1000",
-        "title": "BIO 241 — Lecture",
-        "body": "Species interactions",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-16 10:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-16-1330",
-        "title": "Office Hours",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-16 13:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-16-1600",
-        "title": "田中先生とオンライン打合せ",
-        "body": "共同研究の試料データ",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-16 16:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-17-0900",
-        "title": "Field Station — Sample Inventory",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-17 09:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-17-1230",
-        "title": "佐藤先生と昼食",
-        "body": "学内カフェ",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-17 12:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-17-1500",
-        "title": "Lab 5 採点",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-17 15:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-18-1000",
-        "title": "BIO 241 — Lecture",
-        "body": "Coastal conservation",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-18 10:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-18-1400",
-        "title": "Grant Budget Revision",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-18 14:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-18-1800",
-        "title": "電球を買う",
-        "body": "玄関",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-18 18:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-19-0930",
-        "title": "山本先生 — Seminar Planning",
-        "body": "春学期の招待講演",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-19 09:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-19-1300",
-        "title": "Graduate Advising",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-19 13:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-19-1730",
-        "title": "車の登録更新",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-19 17:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-20-0900",
-        "title": "BIO 241 — Lab",
-        "body": "Survey data analysis",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-20 09:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-20-1400",
-        "title": "Research Group Meeting",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-20 14:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-20-1630",
-        "title": "来週の休講案内",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-20 16:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-21-1000",
-        "title": "水槽メンテナンス",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-21 10:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-21-1500",
-        "title": "花京院とコーヒー",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-21 15:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-22-1800",
-        "title": "講義資料整理",
-        "body": "期末課題の説明を更新",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-22 18:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-23-1000",
-        "title": "BIO 241 — Lecture",
-        "body": "Restoration ecology",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-23 10:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-23-1330",
-        "title": "Office Hours",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-23 13:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-23-1600",
-        "title": "査読修正版確認",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-23 16:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-24-0900",
-        "title": "共同研究データ送付",
-        "body": "田中先生",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-24 09:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-24-1400",
-        "title": "Lab 5 成績確認",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-24 14:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-24-1830",
-        "title": "食料品",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-24 18:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-25-1000",
-        "title": "原稿最終確認",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-25 10:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-25-1500",
-        "title": "研究室施錠・機器確認",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-25 15:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-27-1100",
-        "title": "論文を読む",
-        "body": "Coastal resilience",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-27 11:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-28-1030",
-        "title": "掃除・洗濯",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-28 10:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-28-1600",
-        "title": "水槽フィルター確認",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-28 16:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-29-1800",
-        "title": "翌週の準備",
-        "body": "期末課題、メール返信",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-29 18:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-30-1000",
-        "title": "BIO 241 — Lecture",
-        "body": "Course synthesis",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-30 10:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-30-1330",
-        "title": "Office Hours",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-30 13:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-11-30-1600",
-        "title": "研究費精算締切",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-11-30 16:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-12-01-0900",
-        "title": "BIO 241 講義準備",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-12-01 09:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-12-01-1400",
-        "title": "研究室ミーティング",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-12-01 14:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-12-02-1000",
-        "title": "沿岸サンプル分析",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-12-02 10:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-12-02-1500",
-        "title": "推薦状執筆",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-12-02 15:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-12-03-0930",
-        "title": "BIO 241 講義",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-12-03 09:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-12-03-1330",
-        "title": "Office Hours",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-12-03 13:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-12-04-1000",
-        "title": "期末試験問題の確認",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-12-04 10:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-12-04-1500",
-        "title": "共同研究打ち合わせ",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-12-04 15:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-12-05-1100",
-        "title": "車の点検",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-12-05 11:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-12-06-1600",
-        "title": "買い出し",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-12-06 16:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-12-07-0900",
-        "title": "BIO 241 最終週準備",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-12-07 09:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-12-07-1400",
-        "title": "TA 採点会議",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-12-07 14:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-12-08-1000",
-        "title": "研究データ整理",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-12-08 10:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-12-08-1530",
-        "title": "学科会議",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-12-08 15:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-12-09-0930",
-        "title": "BIO 241 復習",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-12-09 09:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-12-09-1330",
-        "title": "Office Hours",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-12-09 13:30",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-12-10-1000",
-        "title": "論文修正",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-12-10 10:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-12-10-1600",
-        "title": "研究費書類確認",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-12-10 16:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-12-11-0900",
-        "title": "期末試験準備",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-12-11 09:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-12-11-1400",
-        "title": "研究室清掃",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-12-11 14:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-12-12-1100",
-        "title": "歯科予約",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-12-12 11:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-12-14-1000",
-        "title": "期末レポート採点",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-12-14 10:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-12-15-1300",
-        "title": "TA 採点確認",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-12-15 13:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-12-16-1000",
-        "title": "成績集計",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-12-16 10:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-12-17-1400",
-        "title": "研究打ち合わせ",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-12-17 14:00",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-cal-12-18-1100",
-        "title": "成績提出確認",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "time": "2026-12-18 11:00",
-        "meta": {}
-      },
-      {
-        "id": "life-98",
-        "title": "陶芸",
-        "body": "",
-        "time": "2026-09-10 19:00",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "life-99",
-        "title": "陶芸",
-        "body": "市民工房",
-        "time": "2026-09-17 19:00",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "life-100",
-        "title": "陶芸",
-        "body": "市民工房",
-        "time": "2026-09-24 19:00",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "life-101",
-        "title": "ライブ",
-        "body": "一人で参加",
-        "time": "2026-10-17 19:00",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "life-102",
-        "title": "訪問研究へ出発",
-        "body": "乗車券予約済み",
-        "time": "2027-01-05 09:00",
-        "kind": "text",
-        "meta": {}
+        "time": "2024-01-27 08:45",
+        "hidden": true
       }
     ],
     "mail": [
       {
-        "id": "academic-mail-1",
-        "title": "Question about Figure 2 in the lab report",
-        "sender": "Emily Chen",
-        "body": "Dear Professor Kujo,\n\nShould we include our Site B salinity measurement of 12.4 ppt? It is much lower than the other groups' values, but it matches our field notes. Should we exclude it as an outlier?\n\nThank you,\nEmily",
-        "kind": "text",
-        "read": true
-      },
-      {
-        "id": "academic-mail-2",
-        "title": "Re: Question about Figure 2 in the lab report",
-        "sender": "Jotaro Kujo",
-        "body": "Hi Emily,\n\nKeep the measurement. Check your field notes for the sampling time, tide, and any calibration issues. Report what you measured, then discuss why it may differ from the other groups. Don't exclude a value simply because it is unexpected.\n\nBest,\nJ. Kujo",
-        "kind": "text",
-        "outgoing": true,
-        "read": true,
-        "meta": {
-          "to": "Emily Chen"
-        },
-        "folder": "已发送"
-      },
-      {
-        "id": "academic-mail-3",
-        "title": "Office hours this week",
-        "sender": "Daniel Brooks",
-        "body": "Hi Professor,\n\nI have another class during Wednesday office hours. Could we meet Thursday? I'm still confused about recruitment versus population growth in Friday's example.\n\nThanks,\nDaniel",
-        "kind": "text",
-        "read": true
-      },
-      {
-        "id": "academic-mail-4",
-        "title": "Re: Office hours this week",
-        "sender": "Jotaro Kujo",
-        "body": "Hi Daniel,\n\nThursday at 2:30 works. Bring your notes from Friday and the population model worksheet. We can go through the example together.\n\nJ. Kujo",
-        "kind": "text",
-        "outgoing": true,
-        "read": true,
-        "meta": {
-          "to": "Daniel Brooks"
-        },
-        "folder": "已发送"
-      },
-      {
-        "id": "academic-mail-5",
-        "title": "Transect data — revised analysis",
-        "sender": "Maya Patel",
-        "body": "Hi Jotaro,\n\nThe revised script is on the lab drive. The site effect remains significant without the incomplete transects, but the confidence intervals are wider. I also realized my first model treated quadrats within a transect as independent. Can we discuss tomorrow?\n\nMaya",
-        "kind": "text",
-        "read": true
-      },
-      {
-        "id": "academic-mail-6",
-        "title": "Re: Transect data — revised analysis",
-        "sender": "Jotaro Kujo",
-        "body": "Maya,\n\nYes. Leave the manuscript as it is for now. Send me the model output and a plot of the residuals before the meeting. I'd also like to see the estimates with all transects included.\n\nGood catch on the quadrats.\n\nJotaro",
-        "kind": "text",
-        "outgoing": true,
-        "read": true,
-        "meta": {
-          "to": "Maya Patel"
-        },
-        "folder": "已发送"
-      },
-      {
-        "id": "academic-mail-7",
-        "title": "Friday field lab / weather",
-        "sender": "Laura Bennett",
-        "body": "Hi Jotaro,\n\nFriday's forecast isn't looking good. Should we use the preserved specimens or move the data workshop forward if we cancel? The TAs need to know by Thursday. We're also missing three pairs of size 8 boots again.\n\nLaura",
-        "kind": "text",
-        "read": true
-      },
-      {
-        "id": "academic-mail-8",
-        "title": "Re: Friday field lab / weather",
-        "sender": "Jotaro Kujo",
-        "body": "Laura,\n\nMove the data workshop forward if conditions are unsafe. I'll make the call Thursday morning and post an announcement. Please have the TAs check the drying room for the boots.\n\nThanks,\nJotaro",
-        "kind": "text",
-        "outgoing": true,
-        "read": true,
-        "meta": {
-          "to": "Laura Bennett"
-        },
-        "folder": "已发送"
-      },
-      {
-        "id": "academic-mail-9",
-        "title": "Reminder: Spring course schedule — changes due Friday",
-        "sender": "Biology Department Office",
-        "body": "Dear colleagues,\n\nPlease review the spring teaching schedule and send corrections by noon Friday. Confirm your lab sections and enrollment caps. Room assignments are preliminary.\n\nIf you have already responded, no further action is needed.\n\nBest,\nAnne",
-        "kind": "text",
-        "read": true
-      },
-      {
-        "id": "academic-mail-10",
-        "title": "BIO 241 midterm — grading update",
-        "sender": "Noah Williams",
-        "body": "Hi Professor Kujo,\n\nWe've finished Questions 1–4. Several students interpreted 'net movement' in Question 5 differently. I've put six examples in the grading folder. Could you review them before tomorrow's TA meeting?\n\nThanks,\nNoah",
-        "kind": "text",
-        "read": true
-      },
-      {
-        "id": "academic-mail-11",
-        "title": "Re: BIO 241 midterm — grading update",
-        "sender": "Jotaro Kujo",
-        "body": "Noah,\n\nI'll review them this afternoon. Hold Question 5 until we've agreed on the rubric. If the wording allowed both interpretations, we should account for that consistently.\n\nJ. Kujo",
-        "kind": "text",
-        "outgoing": true,
-        "read": true,
-        "meta": {
-          "to": "Noah Williams"
-        },
-        "folder": "已发送"
-      },
-      {
-        "id": "academic-mail-12",
-        "title": "Absence from Friday's lab",
-        "sender": "Sofia Martinez",
-        "body": "Dear Professor Kujo,\n\nI'm sick and won't be able to attend Friday's lab. Is there a makeup section, or should I complete an alternative assignment?\n\nSofia",
-        "kind": "text",
-        "read": false
-      },
-      {
-        "id": "academic-mail-13",
-        "title": "Re: Absence from Friday's lab",
-        "sender": "Jotaro Kujo",
-        "body": "Hi Sofia,\n\nPlease stay home if you're ill. Email Laura about available makeup sections once you're feeling better. If none fit your schedule, we'll arrange an alternative.\n\nBest,\nJ. Kujo",
-        "kind": "text",
-        "outgoing": true,
-        "read": true,
-        "meta": {
-          "to": "Sofia Martinez"
-        },
-        "folder": "已发送"
-      },
-      {
-        "id": "academic-mail-14",
-        "title": "Letter of recommendation request",
-        "sender": "Alex Kim",
-        "body": "Dear Professor Kujo,\n\nI took Marine Ecology with you last spring and worked on the eelgrass project over the summer. Would you be willing to write a recommendation for my graduate applications? The first deadline is December 1.\n\nBest,\nAlex",
-        "kind": "text",
-        "read": true
-      },
-      {
-        "id": "academic-mail-15",
-        "title": "Re: Letter of recommendation request",
-        "sender": "Jotaro Kujo",
-        "body": "Hi Alex,\n\nYes. Send me your CV, draft statement, program list, and deadlines. Include a short summary of your work on the eelgrass project. Please send the materials at least three weeks before the first deadline.\n\nJ. Kujo",
-        "kind": "text",
-        "outgoing": true,
-        "read": true,
-        "meta": {
-          "to": "Alex Kim"
-        },
-        "folder": "已发送"
-      },
-      {
-        "id": "academic-mail-16",
-        "title": "Interlibrary loan request available",
-        "sender": "University Library",
-        "body": "Your requested article is available through your library account. Please access it before the delivery link expires. This is an automated notification; replies are not monitored.",
-        "kind": "text",
-        "read": false
-      },
-      {
-        "id": "academic-mail-17",
-        "title": "Seminar speaker next month",
-        "sender": "Michael Reed",
-        "body": "Jotaro,\n\nWould you be available to meet Dr. Alvarez before her seminar? Her new work on larval dispersal overlaps with your group's project. I can put you down for 11:30 if that works.\n\nMichael",
-        "kind": "text",
-        "read": true
-      },
-      {
-        "id": "academic-mail-18",
-        "title": "Re: Seminar speaker next month",
-        "sender": "Jotaro Kujo",
-        "body": "11:30 works. Please send me her paper when you have it.\n\nJotaro",
-        "kind": "text",
-        "outgoing": true,
-        "read": true,
-        "meta": {
-          "to": "Michael Reed"
-        },
-        "folder": "已发送"
-      },
-      {
-        "id": "academic-mail-19",
-        "title": "Abstract for coastal ecology meeting",
-        "sender": "Maya Patel",
-        "body": "Hi Jotaro,\n\nThe abstract deadline is next Wednesday. I've cut the draft to 248 words, but I'm not sure whether to include the preliminary temperature results. The draft is in the conference folder.\n\nMaya",
-        "kind": "text",
-        "read": true
-      },
-      {
-        "id": "academic-mail-20",
-        "title": "Re: Abstract for coastal ecology meeting",
-        "sender": "Jotaro Kujo",
-        "body": "Leave the temperature results out unless the analysis is ready. The recruitment findings are enough for the abstract. I'll read the draft tomorrow.\n\nJotaro",
-        "kind": "text",
-        "outgoing": true,
-        "read": true,
-        "meta": {
-          "to": "Maya Patel"
-        },
-        "folder": "已发送"
-      },
-      {
-        "id": "academic-mail-21",
-        "title": "Annual research compliance training",
-        "sender": "Research Administration",
-        "body": "Our records indicate that your annual research compliance refresher is due next month. Please complete the assigned module through the university training portal. If you recently completed it, allow two business days for the record to update.",
-        "kind": "text",
-        "read": true
-      },
-      {
-        "id": "academic-mail-22",
-        "title": "Independent study next semester",
-        "sender": "Grace Liu",
-        "body": "Dear Professor Kujo,\n\nI'm a junior interested in coastal restoration. Are you accepting independent study students next semester? I have taken Ecology and Statistics but have not worked in a research lab before.\n\nThank you,\nGrace",
-        "kind": "text",
-        "read": true
-      },
-      {
-        "id": "academic-mail-23",
-        "title": "Re: Independent study next semester",
-        "sender": "Jotaro Kujo",
-        "body": "Hi Grace,\n\nI may have space for one student. Send me your availability and a paragraph about what you would like to investigate. We can discuss whether there is a suitable project.\n\nBest,\nJ. Kujo",
-        "kind": "text",
-        "outgoing": true,
-        "read": true,
-        "meta": {
-          "to": "Grace Liu"
-        },
-        "folder": "已发送"
-      },
-      {
-        "id": "academic-mail-24",
-        "title": "Freezer inventory",
-        "sender": "Laura Bennett",
-        "body": "Hi Jotaro,\n\nCould your group label the remaining sample boxes in the -20 freezer by Monday? We need the shelf space before the next shipment. There are two blue boxes with dates but no project names.\n\nLaura",
-        "kind": "text",
-        "read": false
-      },
-      {
-        "id": "academic-mail-25",
-        "title": "Re: Freezer inventory",
-        "sender": "Jotaro Kujo",
-        "body": "Those are ours. Maya and I will check them Friday. Don't discard anything from that shelf yet.\n\nJotaro",
-        "kind": "text",
-        "outgoing": true,
-        "read": true,
-        "meta": {
-          "to": "Laura Bennett"
-        },
-        "folder": "已发送"
-      },
-      {
-        "id": "academic-mail-26",
-        "title": "Invitation to review a manuscript",
-        "sender": "Journal Editorial Office",
-        "body": "Dear Dr. Kujo,\n\nWe invite you to review a manuscript concerning environmental drivers of juvenile recruitment in coastal habitats. Please indicate within seven days whether you can undertake the review. The proposed review period is three weeks.\n\nSincerely,\nEditorial Office",
-        "kind": "text",
-        "read": true
-      },
-      {
-        "id": "academic-mail-27",
-        "title": "Updated rubric posted",
-        "sender": "Noah Williams",
-        "body": "Hi Professor,\n\nI've updated the Question 5 rubric and rechecked the papers we discussed. The TAs will finish grading tomorrow morning. I'll send the grade distribution before releasing anything.\n\nNoah",
-        "kind": "text",
-        "read": true
-      },
-      {
-        "id": "academic-mail-28",
-        "title": "Re: Updated rubric posted",
-        "sender": "Jotaro Kujo",
-        "body": "Thanks. Check that the same adjustment was applied to every section.\n\nJ. Kujo",
-        "kind": "text",
-        "outgoing": true,
-        "read": true,
-        "meta": {
-          "to": "Noah Williams"
-        },
-        "folder": "已发送"
-      },
-      {
-        "id": "academic-mail-29",
-        "title": "Work order received: Room 312",
-        "sender": "Facilities Service Desk",
-        "body": "Your request concerning the intermittent ceiling light in Room 312 has been received. A technician will be assigned during normal service hours. Please reference the work order number in any follow-up.",
-        "kind": "text",
-        "read": true
-      },
-      {
-        "id": "academic-mail-30",
-        "title": "Advising appointments",
-        "sender": "Anne Foster",
-        "body": "Hi Jotaro,\n\nRegistration opens next week. Could you add a few advising slots to your calendar? Two of your advisees have holds that require a meeting before they can register.\n\nThanks,\nAnne",
-        "kind": "text",
-        "read": true
-      },
-      {
-        "id": "academic-mail-31",
-        "title": "Re: Advising appointments",
-        "sender": "Jotaro Kujo",
-        "body": "Anne,\n\nI've added slots Tuesday and Thursday afternoon. Please send them the booking link.\n\nThanks,\nJotaro",
-        "kind": "text",
-        "outgoing": true,
-        "read": true,
-        "meta": {
-          "to": "Anne Foster"
-        },
-        "folder": "已发送"
-      },
-      {
-        "id": "academic-mail-32",
-        "title": "Re: Question about Figure 2",
-        "sender": "Emily Chen",
-        "body": "Hi Professor Kujo,\n\nWe checked the notes and Site B was sampled shortly after heavy rain. We'll keep the value and discuss freshwater runoff as one possible explanation, without claiming that's definitely what happened.\n\nThank you!\nEmily",
-        "kind": "text",
-        "read": false
-      },
-      {
-        "id": "academic-mail-33",
-        "title": "Thursday seminar: Connectivity in changing coastal ecosystems",
-        "sender": "Department Seminar Series",
-        "body": "Please join us Thursday at 4:00 PM for the Biology Department seminar. Coffee will be available outside the lecture hall at 3:45. Graduate students are invited to attend the discussion afterward.",
-        "kind": "text",
-        "read": true
-      },
-      {
-        "id": "academic-mail-34",
-        "title": "Re: Abstract for coastal ecology meeting",
-        "sender": "Maya Patel",
-        "body": "Hi Jotaro,\n\nI've removed the temperature results and revised the final sentence. The abstract is now 221 words. I also checked the author order with Laura.\n\nMaya",
-        "kind": "text",
-        "read": true
-      },
-      {
-        "id": "academic-mail-35",
-        "title": "Re: Re: Abstract for coastal ecology meeting",
-        "sender": "Jotaro Kujo",
-        "body": "Looks good. Submit this version and save the confirmation in the conference folder.\n\nJotaro",
-        "kind": "text",
-        "outgoing": true,
-        "read": true,
-        "meta": {
-          "to": "Maya Patel"
-        },
-        "folder": "已发送"
-      },
-      {
-        "id": "academic-mail-36",
-        "title": "Purchase request returned for correction",
-        "sender": "Purchasing Office",
-        "body": "The purchase request for field sampling supplies has been returned. Please provide the project account code and a brief business purpose before resubmitting. The request has not been placed with the vendor.",
-        "kind": "text",
-        "read": false
-      },
-      {
-        "id": "academic-mail-37",
-        "title": "Thank you",
-        "sender": "Daniel Brooks",
-        "body": "Hi Professor,\n\nThe worksheet made much more sense after our meeting. I realized I was counting new recruits twice in the population equation. Thanks for taking the time.\n\nDaniel",
-        "kind": "text",
-        "read": true
-      },
-      {
-        "id": "academic-mail-38",
-        "title": "Re: Thank you",
-        "sender": "Jotaro Kujo",
-        "body": "Glad that helped.\n\nJ. Kujo",
-        "kind": "text",
-        "outgoing": true,
-        "read": true,
-        "meta": {
-          "to": "Daniel Brooks"
-        },
-        "folder": "已发送"
-      },
-      {
-        "id": "academic-mail-39",
-        "title": "Re: Seminar speaker next month",
-        "sender": "Michael Reed",
-        "body": "Thanks. I've added you to the schedule. Alvarez's paper is in the seminar folder. Dinner is at 6:30 if you're free.\n\nMichael",
-        "kind": "text",
-        "read": true
-      },
-      {
-        "id": "academic-mail-40",
-        "title": "Re: Re: Seminar speaker next month",
-        "sender": "Jotaro Kujo",
-        "body": "I can meet her before the seminar, but I can't make dinner.\n\nJotaro",
-        "kind": "text",
-        "outgoing": true,
-        "read": true,
-        "meta": {
-          "to": "Michael Reed"
-        },
-        "folder": "已发送"
-      },
-      {
-        "id": "jotaro-extra-mail-1",
-        "title": "河口域の塩分データについて",
-        "sender": "田中 直樹",
-        "body": "空条先生\n\nSite B の測定値について、採水時刻と直前の降雨量を比較したいと考えています。来週オンラインでお時間をいただけますでしょうか。\n\n田中",
-        "kind": "text",
-        "read": false,
-        "outgoing": false
-      },
-      {
-        "id": "jotaro-extra-mail-2",
-        "title": "Re: 河口域の塩分データについて",
-        "sender": "空条承太郎",
-        "body": "田中先生\n\n月曜16時でお願いします。降雨量の記録を添付資料にまとめます。\n\n空条",
-        "kind": "text",
-        "read": true,
-        "outgoing": true,
-        "folder": "已发送"
-      },
-      {
-        "id": "jotaro-extra-mail-3",
-        "title": "春学期セミナーの講演者候補",
-        "sender": "山本 健一",
-        "body": "空条先生\n\n候補者を三名に絞りました。木曜の打合せで研究テーマと日程をご相談できれば幸いです。\n\n山本",
-        "kind": "text",
-        "read": false,
-        "outgoing": false
-      },
-      {
-        "id": "jotaro-extra-mail-4",
-        "title": "学生発表の評価基準について",
-        "sender": "佐藤 美咲",
-        "body": "空条先生\n\n火曜のお昼に、合同発表会の評価基準について少しご相談させてください。資料は当日持参します。\n\n佐藤",
-        "kind": "text",
-        "read": false,
-        "outgoing": false
-      },
-      {
-        "id": "jotaro-extra-mail-5",
-        "title": "Lab 5 identification key",
-        "sender": "Emily Chen",
-        "body": "Dear Professor Kujo,\n\nWill the identification key used in lab also be available for the final project? I would like to check two specimens before submitting my survey.\n\nEmily",
-        "kind": "text",
-        "read": false,
-        "outgoing": false
-      },
-      {
-        "id": "jotaro-extra-mail-6",
-        "title": "Re: Lab 5 identification key",
-        "sender": "空条承太郎",
-        "body": "Emily,\n\nYes. Use the version posted with Lab 5 in Canvas. Include your uncertainty if the specimen cannot be identified to species.\n\nJ. Kujo",
-        "kind": "text",
-        "read": true,
-        "outgoing": true,
-        "folder": "已发送"
-      },
-      {
-        "id": "jotaro-extra-mail-7",
-        "title": "Grant budget: equipment justification",
-        "sender": "Anne Foster",
-        "body": "Jotaro,\n\nCould you separate replacement supplies from new equipment in the budget justification? The internal review team needs the revised PDF by Wednesday.\n\nAnne",
-        "kind": "text",
-        "read": false,
-        "outgoing": false
-      },
-      {
-        "id": "jotaro-extra-mail-8",
-        "title": "Re: Grant budget: equipment justification",
-        "sender": "空条承太郎",
-        "body": "Anne,\n\nI'll revise the equipment section and send the PDF Wednesday morning.\n\nJotaro",
-        "kind": "text",
-        "read": true,
-        "outgoing": true,
-        "folder": "已发送"
-      },
-      {
-        "id": "jotaro-extra-mail-9",
-        "title": "Figure 3 and revised methods",
-        "sender": "Michael Reed",
-        "body": "Jotaro,\n\nThe updated figure is in the shared folder. I added the sampling dates to the methods, but please check the wording on the rainfall comparison.\n\nMichael",
-        "kind": "text",
-        "read": false,
-        "outgoing": false
-      },
-      {
-        "id": "jotaro-extra-mail-10",
-        "title": "Summer research application follow-up",
-        "sender": "Noah Williams",
-        "body": "Dear Professor Kujo,\n\nThank you for meeting with me. Would a short proposal focused on estuarine monitoring be appropriate for the summer application?\n\nNoah",
-        "kind": "text",
-        "read": false,
-        "outgoing": false
-      },
-      {
-        "id": "jotaro-extra-mail-11",
-        "title": "Re: Summer research application follow-up",
-        "sender": "空条承太郎",
-        "body": "Noah,\n\nYes. Narrow the question to something you can measure within the summer sampling period. Send me a one-page outline next week.\n\nJ. Kujo",
-        "kind": "text",
-        "read": true,
-        "outgoing": true,
-        "folder": "已发送"
-      },
-      {
-        "id": "jotaro-extra-mail-12",
-        "title": "Spring teaching availability",
-        "sender": "Department Administration",
-        "body": "Dear faculty,\n\nPlease confirm your spring teaching availability and any laboratory scheduling constraints before the end of the month.\n\nDepartment Office",
-        "kind": "text",
-        "read": false,
-        "outgoing": false
-      },
-      {
-        "id": "jotaro-extra-mail-13",
-        "title": "Sample freezer inventory",
-        "sender": "Field Station",
-        "body": "Professor Kujo,\n\nThe updated inventory sheet is ready for review. Please verify the labels for the November estuary samples before the next collection.\n\nField Station",
-        "kind": "text",
-        "read": false,
-        "outgoing": false
-      },
-      {
-        "id": "jotaro-extra-mail-14",
-        "title": "Kitchen faucet repair confirmation",
-        "sender": "Building Management",
-        "body": "Your maintenance visit is scheduled for November 7, between 9 AM and noon. Please ensure the area beneath the sink is accessible.",
-        "kind": "text",
-        "read": false,
-        "outgoing": false
-      },
-      {
-        "id": "jotaro-extra-mail-15",
-        "title": "Interlibrary loan items due",
-        "sender": "Library Resource Sharing",
-        "body": "Two interlibrary loan items are due November 7. Please return them at the service desk or request a renewal before the due date.",
-        "kind": "text",
-        "read": false,
-        "outgoing": false
-      },
-      {
-        "id": "jotaro-extra-mail-16",
-        "title": "共同研究データの送付",
-        "sender": "空条承太郎",
-        "body": "田中先生\n\nこちらの採水記録と降雨量の比較表を共有フォルダに追加しました。測定条件の違いについては注記をご確認ください。\n\n空条",
-        "kind": "text",
-        "read": true,
-        "outgoing": true,
-        "folder": "已发送"
-      },
-      {
-        "id": "life-58",
-        "title": "火曜日の写真について",
-        "body": "火曜日の授業で見せていただいた海辺の写真をレポートで引用してもいいですか。出典も教えてください。",
-        "time": "2026-11-30 09:38",
-        "kind": "text",
-        "meta": {},
-        "sender": "山口 葵",
-        "read": false
-      },
-      {
-        "id": "life-59",
-        "title": "Re: 火曜日の写真について",
-        "body": "構わない。二枚一緒に使うこと。撮影：小七・空条承太郎、2017年8月14日。",
-        "time": "2026-11-30 09:40",
-        "kind": "text",
-        "meta": {},
-        "sender": "空条承太郎",
-        "read": true,
-        "folder": "已发送"
-      },
-      {
-        "id": "life-60",
-        "title": "火曜日の教室",
-        "body": "授業記録用の写真です。二枚目を映した瞬間、最前列の学生が隣の人を呼んでいました。",
-        "time": "2026-11-30 09:39",
-        "kind": "text",
-        "meta": {},
-        "sender": "佐藤 美咲",
-        "read": false
-      },
-      {
-        "id": "life-61",
-        "title": "匿名授業評価",
-        "body": "二ページ目からついていけませんでした。先生には直感的でも、初めて聞く私にはわかりません。",
-        "time": "2010-12-18 12:00",
-        "kind": "text",
-        "meta": {},
-        "sender": "教務課",
-        "read": false
-      },
-      {
-        "id": "life-62",
-        "title": "選考結果のお知らせ",
-        "body": "小七様、ご応募いただいた作品の掲載が決まりました。最終原稿をご確認ください。",
-        "time": "2019-05-02 10:00",
-        "kind": "text",
-        "meta": {},
-        "sender": "編集部",
-        "read": false
-      },
-      {
-        "id": "life-63",
-        "title": "海岸分類図の訂正",
-        "body": "現地写真と分類資料を添付します。旧版の図では人工護岸が自然海岸に分類されています。",
-        "time": "2026-03-18 10:10",
-        "kind": "text",
-        "meta": {},
-        "sender": "伊藤 遥",
-        "read": false
-      },
-      {
-        "id": "life-64",
-        "title": "実験室利用予定の確認",
-        "body": "6月24日にお送りした表へのご返信がありません。金曜までにご確認ください。",
-        "time": "2026-07-08 09:00",
-        "kind": "text",
-        "meta": {},
-        "sender": "西村 真紀",
-        "read": false
-      },
-      {
-        "id": "life-65",
-        "title": "Re: 実験室利用予定",
-        "body": "こちらの確認漏れでした。学生の前での発言も訂正します。申し訳ありません。",
-        "time": "2026-10-09 17:00",
-        "kind": "text",
-        "meta": {},
-        "sender": "空条承太郎",
-        "read": true,
-        "folder": "已发送"
-      },
-      {
-        "id": "life-66",
-        "title": "原稿の著者欄",
-        "body": "私の名前がない理由を教えてください。",
-        "time": "2026-10-20 11:00",
-        "kind": "text",
-        "meta": {},
-        "sender": "岡田 蓮",
-        "read": false
-      },
-      {
-        "id": "life-67",
-        "title": "Re: 原稿の著者欄",
-        "body": "採集、解析、図版作成の履歴を確認する。金曜に一緒に確認したい。",
-        "time": "2026-10-22 16:00",
-        "kind": "text",
-        "meta": {},
-        "sender": "空条承太郎",
-        "read": true,
-        "folder": "已发送"
-      },
-      {
-        "id": "life-68",
-        "title": "改訂稿の確認",
-        "body": "著者欄と貢献記載を確認しました。解析方法の段落にはまだ修正があります。",
-        "time": "2026-11-03 12:00",
-        "kind": "text",
-        "meta": {},
-        "sender": "岡田 蓮",
-        "read": false
-      },
-      {
-        "id": "life-69",
-        "title": "Visiting Scholar Invitation",
-        "body": "We are pleased to invite you for a three-month coastal research visit beginning in January. Please confirm your travel arrangements.",
-        "time": "2026-11-12 10:00",
-        "kind": "text",
-        "meta": {},
-        "sender": "Research Office",
-        "read": false
-      },
-      {
-        "id": "life-70",
-        "title": "乗車券予約完了",
-        "body": "2027年1月5日出発。予約確定。",
-        "time": "2026-11-24 10:00",
-        "kind": "text",
-        "meta": {},
-        "sender": "予約センター",
-        "read": false
+        "id": "demo-26",
+        "title": "海洋生物学の資料",
+        "body": "承太郎君、参考になりそうな資料を送ります。",
+        "time": "2024-01-26 09:05",
+        "hidden": true,
+        "sender": "佐伯先生"
+      },
+      {
+        "id": "demo-53",
+        "title": "Application Status Update",
+        "body": "Your application is complete.",
+        "time": "2024-01-28 09:00",
+        "hidden": true,
+        "sender": "Admissions Office"
       }
-    ],
-    "clock": [],
-    "reminders": [
-      {
-        "id": "jotaro-rem-001",
-        "title": "Lab 4の塩分データを再確認",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "BIO 241",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-002",
-        "title": "欠席者の提出物を確認",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "BIO 241",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-003",
-        "title": "採点基準を見直す",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "BIO 241",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-004",
-        "title": "再提出の期限を連絡",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "BIO 241",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-005",
-        "title": "期末試験の問題を校正",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "BIO 241",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-006",
-        "title": "Office Hoursの予約を確認",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "BIO 241",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-007",
-        "title": "TAに採点分担を送る",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "BIO 241",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-008",
-        "title": "実習器具の返却を確認",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "BIO 241",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-009",
-        "title": "学生の質問に返信",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "BIO 241",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-010",
-        "title": "成績入力の締切を確認",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "BIO 241",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-011",
-        "title": "講義スライドを修正",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "BIO 241",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-012",
-        "title": "参考文献を学生に共有",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "BIO 241",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-013",
-        "title": "採水ボトルを洗浄",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "研究",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-014",
-        "title": "塩分計を校正",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "研究",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-015",
-        "title": "水温ロガーの電池交換",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "研究",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-016",
-        "title": "Lab 4の外れ値を確認",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "研究",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-017",
-        "title": "サンプル番号を照合",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "研究",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-018",
-        "title": "冷凍庫の在庫を確認",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "研究",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-019",
-        "title": "調査船の予約を確認",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "研究",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-020",
-        "title": "潮汐表を確認",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "研究",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-021",
-        "title": "採集許可証の期限を確認",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "研究",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-022",
-        "title": "共同研究者に図表を送る",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "研究",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-023",
-        "title": "論文の査読コメントを整理",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "研究",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-024",
-        "title": "研究費の領収書を提出",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "研究",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-025",
-        "title": "データをバックアップ",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "研究",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-026",
-        "title": "顕微鏡の点検を依頼",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "研究",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-027",
-        "title": "標本写真のファイル名を統一",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "研究",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-028",
-        "title": "研究室ミーティングの議題を送る",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "研究",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-029",
-        "title": "推薦状の下書きを仕上げる",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "大学",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-030",
-        "title": "図書館の本を返却",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "大学",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-031",
-        "title": "学科会議の資料を読む",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "大学",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-032",
-        "title": "出張精算の状況を確認",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "大学",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-033",
-        "title": "来学期のシラバスを提出",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "大学",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-034",
-        "title": "研究倫理研修の期限を確認",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "大学",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-035",
-        "title": "学科事務に返信",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "大学",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-036",
-        "title": "プリンターの用紙を補充",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "大学",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-037",
-        "title": "車検の予約を確認",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "私用",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-038",
-        "title": "歯科に電話",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "私用",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-039",
-        "title": "クリーニングを受け取る",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "私用",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-040",
-        "title": "コーヒー豆を買う",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "私用",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-041",
-        "title": "洗剤を買う",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "私用",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-042",
-        "title": "修理業者に折り返す",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "私用",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-043",
-        "title": "郵便物を確認",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "私用",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-044",
-        "title": "電球を交換",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "私用",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-045",
-        "title": "傘を研究室から持ち帰る",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "私用",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-046",
-        "title": "冷蔵庫の中を整理",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "私用",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-047",
-        "title": "携帯の充電器を探す",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "私用",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-048",
-        "title": "母に折り返す",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "私用",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-049",
-        "title": "徐倫に連絡",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "私用",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-050",
-        "title": "ガソリンを入れる",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "私用",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-051",
-        "title": "冬用のコートを出す",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "私用",
-        "meta": {}
-      },
-      {
-        "id": "jotaro-rem-052",
-        "title": "鍵の予備を確認",
-        "body": "",
-        "sender": "空条承太郎",
-        "kind": "text",
-        "folder": "私用",
-        "meta": {}
-      },
-      {
-        "id": "life-103",
-        "title": "写真の引用元を送る",
-        "body": "",
-        "time": "2026-11-30 12:00",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "life-104",
-        "title": "岡田の方法節を確認",
-        "body": "",
-        "time": "2026-12-01 10:00",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "life-105",
-        "title": "森田に鍵を渡す",
-        "body": "",
-        "time": "2026-12-02 10:00",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "files": [
-      {
-        "id": "life-71",
-        "title": "BIO 241 初年度・講義ノート",
-        "body": "2頁：ここは直感的なはず。",
-        "time": "2010-09-01 09:00",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "life-72",
-        "title": "海岸観察・連続写真の記録",
-        "body": "10:02:11 岩礁が露出。10:02:49 波が岩礁を覆う。撮影者：小七、空条承太郎。",
-        "time": "2017-08-14 10:00",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "life-73",
-        "title": "応募原稿・印刷用",
-        "body": "余白とページ番号を修正。削除を提案された段落は著者が復元。",
-        "time": "2019-03-11 21:00",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "life-74",
-        "title": "BIO 241 海岸分類図 v4",
-        "body": "人工護岸の分類を訂正。現地写真・訂正協力：伊藤遥。",
-        "time": "2026-04-01 09:00",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "life-75",
-        "title": "研究計画 v1",
-        "body": "沿岸観測点を三か月で比較する。",
-        "time": "2026-10-21 10:00",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "life-76",
-        "title": "研究計画 v2",
-        "body": "現地チームとの共同解析と貢献記録を追加。",
-        "time": "2026-11-01 10:00",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "life-77",
-        "title": "沿岸研究・改訂稿",
-        "body": "著者：空条承太郎、岡田蓮。岡田：採集、解析、図版。方法節は再確認中。",
-        "time": "2026-11-03 10:00",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "life-78",
-        "title": "BIO 241 視点と時間",
-        "body": "1頁：この写真で最も見落としやすいものは何か。\n2頁：同じ一分間の次の写真。岩礁は波に覆われている。\n撮影：小七・空条承太郎。",
-        "time": "2026-11-24 08:00",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "life-79",
-        "title": "BIO 241 説明例",
-        "body": "学生の提案：コンビニのレシートで分類の基準を説明する。使用許可を取る。",
-        "time": "2026-11-25 10:00",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "music": [],
-    "maps": [],
-    "weather": [],
-    "wallet": [],
-    "health": [],
-    "find": [],
-    "calculator": [],
-    "settings": [],
-    "weibo": [],
-    "redbook": [],
-    "douyin": [],
-    "bilibili": [],
-    "alipay": [],
-    "taobao": [],
-    "netease": [],
-    "delivery": [],
-    "forum": [],
-    "instagram": [],
-    "tiktok": [],
-    "twitter": [],
-    "youtube": [],
-    "snapchat": [],
-    "facebook": [],
-    "reddit": [],
-    "spotify": [],
-    "netflix": [],
-    "pinterest": [],
-    "threads": [],
-    "appstore": []
+    ]
   },
-  "variables": {},
-  "events": [],
+  "variables": {
+    "lifeDemo": true,
+    "day": 0,
+    "reply": "pending"
+  },
+  "events": [
+    {
+      "id": "advance-one",
+      "label": "1月26日",
+      "event": "lifeNext",
+      "target": "",
+      "actions": [
+        {
+          "type": "variable",
+          "key": "day",
+          "value": 1
+        },
+        {
+          "type": "date",
+          "key": "",
+          "value": "2024-01-26"
+        },
+        {
+          "type": "time",
+          "key": "",
+          "value": "10:42"
+        },
+        {
+          "type": "unlock",
+          "key": "demo-16",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-17",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-18",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-19",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-20",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-21",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-22",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-23",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-24",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-25",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-26",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-27",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-28",
+          "value": true
+        },
+        {
+          "type": "notification",
+          "key": "",
+          "value": "微信：なな — 我想去那个书店"
+        }
+      ],
+      "conditions": [
+        {
+          "key": "day",
+          "op": "eq",
+          "value": 0
+        }
+      ],
+      "next": [],
+      "type": "event"
+    },
+    {
+      "id": "book-choice",
+      "label": "今日の予定",
+      "event": "read",
+      "target": "demo-20",
+      "actions": [],
+      "conditions": [
+        {
+          "key": "reply",
+          "op": "eq",
+          "value": "pending"
+        }
+      ],
+      "next": [
+        "accept",
+        "later",
+        "decline",
+        "auto"
+      ],
+      "type": "choice"
+    },
+    {
+      "id": "accept",
+      "label": "いいよ。何時？",
+      "event": "",
+      "target": "",
+      "actions": [
+        {
+          "type": "variable",
+          "key": "reply",
+          "value": "accept"
+        },
+        {
+          "type": "unlock",
+          "key": "demo-29",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-30",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-31",
+          "value": true
+        }
+      ],
+      "conditions": [],
+      "next": [],
+      "type": "event"
+    },
+    {
+      "id": "later",
+      "label": "夕方なら行ける",
+      "event": "",
+      "target": "",
+      "actions": [
+        {
+          "type": "variable",
+          "key": "reply",
+          "value": "later"
+        },
+        {
+          "type": "unlock",
+          "key": "demo-34",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-35",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-36",
+          "value": true
+        }
+      ],
+      "conditions": [],
+      "next": [],
+      "type": "event"
+    },
+    {
+      "id": "decline",
+      "label": "今日は勉強する",
+      "event": "",
+      "target": "",
+      "actions": [
+        {
+          "type": "variable",
+          "key": "reply",
+          "value": "decline"
+        },
+        {
+          "type": "unlock",
+          "key": "demo-39",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-40",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-41",
+          "value": true
+        }
+      ],
+      "conditions": [],
+      "next": [],
+      "type": "event"
+    },
+    {
+      "id": "auto",
+      "label": "承太郎に任せる",
+      "event": "",
+      "target": "",
+      "actions": [
+        {
+          "type": "variable",
+          "key": "reply",
+          "value": "accept"
+        },
+        {
+          "type": "unlock",
+          "key": "demo-29",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-30",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-31",
+          "value": true
+        }
+      ],
+      "conditions": [],
+      "next": [],
+      "type": "event"
+    },
+    {
+      "id": "default-reply",
+      "label": "自動返信",
+      "event": "lifeNext",
+      "target": "",
+      "actions": [
+        {
+          "type": "variable",
+          "key": "reply",
+          "value": "accept"
+        },
+        {
+          "type": "unlock",
+          "key": "demo-29",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-30",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-31",
+          "value": true
+        }
+      ],
+      "conditions": [
+        {
+          "key": "day",
+          "op": "eq",
+          "value": 1
+        },
+        {
+          "key": "reply",
+          "op": "eq",
+          "value": "pending"
+        }
+      ],
+      "next": [],
+      "type": "event"
+    },
+    {
+      "id": "advance-two",
+      "label": "1月27日",
+      "event": "lifeNext",
+      "target": "",
+      "actions": [
+        {
+          "type": "variable",
+          "key": "day",
+          "value": 2
+        },
+        {
+          "type": "date",
+          "key": "",
+          "value": "2024-01-27"
+        },
+        {
+          "type": "time",
+          "key": "",
+          "value": "09:25"
+        },
+        {
+          "type": "unlock",
+          "key": "demo-44",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-45",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-46",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-47",
+          "value": true
+        },
+        {
+          "type": "notification",
+          "key": "",
+          "value": "LINE：母さん"
+        }
+      ],
+      "conditions": [
+        {
+          "key": "day",
+          "op": "eq",
+          "value": 1
+        }
+      ],
+      "next": [],
+      "type": "event"
+    },
+    {
+      "id": "follow-accept",
+      "label": "翌日の会話",
+      "event": "variable",
+      "target": "day",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "demo-32",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-33",
+          "value": true
+        }
+      ],
+      "conditions": [
+        {
+          "key": "day",
+          "op": "eq",
+          "value": 2
+        },
+        {
+          "key": "reply",
+          "op": "eq",
+          "value": "accept"
+        }
+      ],
+      "next": [],
+      "type": "event"
+    },
+    {
+      "id": "follow-later",
+      "label": "翌日の会話",
+      "event": "variable",
+      "target": "day",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "demo-37",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-38",
+          "value": true
+        }
+      ],
+      "conditions": [
+        {
+          "key": "day",
+          "op": "eq",
+          "value": 2
+        },
+        {
+          "key": "reply",
+          "op": "eq",
+          "value": "later"
+        }
+      ],
+      "next": [],
+      "type": "event"
+    },
+    {
+      "id": "follow-decline",
+      "label": "翌日の会話",
+      "event": "variable",
+      "target": "day",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "demo-42",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-43",
+          "value": true
+        }
+      ],
+      "conditions": [
+        {
+          "key": "day",
+          "op": "eq",
+          "value": 2
+        },
+        {
+          "key": "reply",
+          "op": "eq",
+          "value": "decline"
+        }
+      ],
+      "next": [],
+      "type": "event"
+    },
+    {
+      "id": "advance-three",
+      "label": "1月28日",
+      "event": "lifeNext",
+      "target": "",
+      "actions": [
+        {
+          "type": "variable",
+          "key": "day",
+          "value": 3
+        },
+        {
+          "type": "date",
+          "key": "",
+          "value": "2024-01-28"
+        },
+        {
+          "type": "time",
+          "key": "",
+          "value": "10:10"
+        },
+        {
+          "type": "unlock",
+          "key": "demo-48",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-49",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-50",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-51",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-52",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-53",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "demo-54",
+          "value": true
+        },
+        {
+          "type": "notification",
+          "key": "",
+          "value": "メール：Application Status Update"
+        }
+      ],
+      "conditions": [
+        {
+          "key": "day",
+          "op": "eq",
+          "value": 2
+        }
+      ],
+      "next": [],
+      "type": "event"
+    }
+  ],
   "tests": []
 }
