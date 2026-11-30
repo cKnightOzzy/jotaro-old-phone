@@ -3,7 +3,7 @@
   "id": "jotaro-life-demo",
   "title": "空条承太郎 · 2024",
   "description": "人生模拟测试：1月25日至28日",
-  "revision": 1,
+  "revision": 2,
   "phone": {
     "owner": "空条承太郎",
     "date": "2024-01-25",
@@ -1419,6 +1419,11 @@
           "type": "notification",
           "key": "",
           "value": "メール：Application Status Update"
+        },
+        {
+          "type": "ending",
+          "key": "",
+          "value": "第一阶段体验完成"
         }
       ],
       "conditions": [
@@ -1432,5 +1437,184 @@
       "type": "event"
     }
   ],
-  "tests": []
+  "tests": [
+    {
+      "name": "accept",
+      "steps": [
+        {
+          "event": "lifeNext",
+          "target": ""
+        },
+        {
+          "event": "read",
+          "target": "demo-20"
+        },
+        {
+          "choose": "accept"
+        },
+        {
+          "event": "lifeNext",
+          "target": ""
+        },
+        {
+          "event": "lifeNext",
+          "target": ""
+        }
+      ],
+      "ending": "第一阶段体验完成",
+      "expectUnlocked": [
+        "demo-29",
+        "demo-30",
+        "demo-31",
+        "demo-48",
+        "demo-49",
+        "demo-50",
+        "demo-51",
+        "demo-52",
+        "demo-53",
+        "demo-54"
+      ]
+    },
+    {
+      "name": "later",
+      "steps": [
+        {
+          "event": "lifeNext",
+          "target": ""
+        },
+        {
+          "event": "read",
+          "target": "demo-20"
+        },
+        {
+          "choose": "later"
+        },
+        {
+          "event": "lifeNext",
+          "target": ""
+        },
+        {
+          "event": "lifeNext",
+          "target": ""
+        }
+      ],
+      "ending": "第一阶段体验完成",
+      "expectUnlocked": [
+        "demo-34",
+        "demo-35",
+        "demo-36",
+        "demo-48",
+        "demo-49",
+        "demo-50",
+        "demo-51",
+        "demo-52",
+        "demo-53",
+        "demo-54"
+      ]
+    },
+    {
+      "name": "decline",
+      "steps": [
+        {
+          "event": "lifeNext",
+          "target": ""
+        },
+        {
+          "event": "read",
+          "target": "demo-20"
+        },
+        {
+          "choose": "decline"
+        },
+        {
+          "event": "lifeNext",
+          "target": ""
+        },
+        {
+          "event": "lifeNext",
+          "target": ""
+        }
+      ],
+      "ending": "第一阶段体验完成",
+      "expectUnlocked": [
+        "demo-39",
+        "demo-40",
+        "demo-41",
+        "demo-48",
+        "demo-49",
+        "demo-50",
+        "demo-51",
+        "demo-52",
+        "demo-53",
+        "demo-54"
+      ]
+    },
+    {
+      "name": "auto",
+      "steps": [
+        {
+          "event": "lifeNext",
+          "target": ""
+        },
+        {
+          "event": "read",
+          "target": "demo-20"
+        },
+        {
+          "choose": "auto"
+        },
+        {
+          "event": "lifeNext",
+          "target": ""
+        },
+        {
+          "event": "lifeNext",
+          "target": ""
+        }
+      ],
+      "ending": "第一阶段体验完成",
+      "expectUnlocked": [
+        "demo-29",
+        "demo-30",
+        "demo-31",
+        "demo-48",
+        "demo-49",
+        "demo-50",
+        "demo-51",
+        "demo-52",
+        "demo-53",
+        "demo-54"
+      ]
+    },
+    {
+      "name": "skip",
+      "steps": [
+        {
+          "event": "lifeNext",
+          "target": ""
+        },
+        {
+          "event": "lifeNext",
+          "target": ""
+        },
+        {
+          "event": "lifeNext",
+          "target": ""
+        }
+      ],
+      "ending": "第一阶段体验完成",
+      "expectUnlocked": [
+        "demo-29",
+        "demo-30",
+        "demo-31",
+        "demo-48",
+        "demo-49",
+        "demo-50",
+        "demo-51",
+        "demo-52",
+        "demo-53",
+        "demo-54"
+      ]
+    }
+  ]
 }
