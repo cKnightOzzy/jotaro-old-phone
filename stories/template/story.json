@@ -3,10 +3,10 @@
   "id": "ui-test-phone-v2",
   "title": "捡手机",
   "description": "仅用于界面测试，不含剧情",
-  "revision": 6,
+  "revision": 7,
   "phone": {
     "owner": "空条承太郎",
-    "date": "2026-10-25",
+    "date": "2026-11-30",
     "time": "09:41",
     "battery": 94,
     "network": "5G",
@@ -530,6 +530,48 @@
       "name": "花京院 典明",
       "phone": "",
       "bio": ""
+    },
+    {
+      "id": "oldfriend",
+      "name": "森田 玲",
+      "phone": "",
+      "bio": ""
+    },
+    {
+      "id": "bookfriend",
+      "name": "藤井 澪",
+      "phone": "",
+      "bio": ""
+    },
+    {
+      "id": "baker",
+      "name": "高橋 杏",
+      "phone": "",
+      "bio": ""
+    },
+    {
+      "id": "graduate",
+      "name": "伊藤 遥",
+      "phone": "",
+      "bio": ""
+    },
+    {
+      "id": "assistant",
+      "name": "岡田 蓮",
+      "phone": "",
+      "bio": ""
+    },
+    {
+      "id": "colleague",
+      "name": "西村 真紀",
+      "phone": "",
+      "bio": ""
+    },
+    {
+      "id": "student",
+      "name": "山口 葵",
+      "phone": "",
+      "bio": ""
     }
   ],
   "chats": [
@@ -621,6 +663,150 @@
           "id": "wife-msg-16",
           "body": "回去给你。",
           "senderId": "owner"
+        },
+        {
+          "id": "life-1",
+          "time": "2008-07-19 02:13",
+          "senderId": "owner",
+          "body": "どっちがいい。"
+        },
+        {
+          "id": "life-2",
+          "time": "2008-07-19 02:14",
+          "senderId": "owner",
+          "body": "魚の磁石。表と裏。"
+        },
+        {
+          "id": "life-3",
+          "time": "2008-07-19 02:16",
+          "senderId": "wife",
+          "body": "同じ魚じゃん。裏のほう。"
+        },
+        {
+          "id": "life-4",
+          "time": "2011-04-09 15:45",
+          "senderId": "wife",
+          "body": "15:43の写真、お気に入りにした。床に這いつくばってる教授。"
+        },
+        {
+          "id": "life-5",
+          "time": "2011-04-09 15:47",
+          "senderId": "owner",
+          "body": "まだ教授じゃない。ネジは見つかった。"
+        },
+        {
+          "id": "life-6",
+          "time": "2013-06-12 18:04",
+          "senderId": "wife",
+          "body": "来月、金沢で展示見て、ずっと文通してた友達にも会うよ。一人で行く。"
+        },
+        {
+          "id": "life-7",
+          "time": "2013-06-12 18:07",
+          "senderId": "owner",
+          "body": "わかった。"
+        },
+        {
+          "id": "life-8",
+          "time": "2013-07-03 20:10",
+          "senderId": "owner",
+          "body": "友達にも会うのか。なぜ先に言わなかった。"
+        },
+        {
+          "id": "life-9",
+          "time": "2013-07-03 20:12",
+          "senderId": "wife",
+          "body": "先月言った。あなたがお湯沸くの見てた日。"
+        },
+        {
+          "id": "life-10",
+          "time": "2015-09-18 11:20",
+          "senderId": "owner",
+          "body": "出張が延びた。週末の予約は来週に変えた。"
+        },
+        {
+          "id": "life-11",
+          "time": "2015-09-18 11:31",
+          "senderId": "wife",
+          "body": "変更する前に私に聞いてほしかった。私の予定でもあるんだから。"
+        },
+        {
+          "id": "life-12",
+          "time": "2015-09-24 16:10",
+          "senderId": "wife",
+          "body": "何時に着く？"
+        },
+        {
+          "id": "life-13",
+          "time": "2015-09-24 16:20",
+          "senderId": "owner",
+          "body": "六時。先に聞きたい。今夜は予定があるか。"
+        },
+        {
+          "id": "life-14",
+          "time": "2017-08-14 10:03",
+          "senderId": "owner",
+          "body": "岩礁の露出時間と潮位の関係は、静止画だけでは伝わりにくい。観察者の位置も影響する。"
+        },
+        {
+          "id": "life-15",
+          "time": "2017-08-14 10:05",
+          "senderId": "wife",
+          "body": "次の写真そのまま見せてよ。長々説明されても波が来たのわかんなかった。"
+        },
+        {
+          "id": "life-16",
+          "time": "2017-09-12 12:10",
+          "senderId": "owner",
+          "body": "学生が当てた。"
+        },
+        {
+          "id": "life-17",
+          "time": "2017-09-12 12:11",
+          "senderId": "wife",
+          "body": "次の写真見せた？"
+        },
+        {
+          "id": "life-18",
+          "time": "2017-09-12 12:12",
+          "senderId": "owner",
+          "body": "最後に見せた。"
+        },
+        {
+          "id": "life-19",
+          "time": "2018-02-06 21:02",
+          "senderId": "owner",
+          "body": "『この前の分』とはどれだ。"
+        },
+        {
+          "id": "life-20",
+          "time": "2018-02-06 21:05",
+          "senderId": "wife",
+          "body": "思い出せないなら私のおごりってことで。"
+        },
+        {
+          "id": "life-21",
+          "time": "2018-02-09 19:01",
+          "senderId": "owner",
+          "body": "やはりわからん。"
+        },
+        {
+          "id": "life-22",
+          "time": "2018-02-09 19:03",
+          "senderId": "wife",
+          "body": "じゃあ私のおごり。"
+        },
+        {
+          "id": "life-23",
+          "time": "2019-03-11 22:01",
+          "senderId": "wife",
+          "body": "応募書類、印刷ありがとう。あの段落は戻した。あれが書きたかったから。"
+        },
+        {
+          "id": "life-24",
+          "time": "2019-03-11 22:08",
+          "senderId": "owner",
+          "body": "了解した。"
         }
       ]
     },
@@ -1010,17 +1196,382 @@
           "id": "jp-kakyoin-msg-9",
           "body": "土曜に見る。",
           "senderId": "owner"
+        },
+        {
+          "id": "life-54",
+          "time": "2024-05-04 15:00",
+          "senderId": "owner",
+          "body": "明日、家の片付けを手伝ってもらえるか。"
+        },
+        {
+          "id": "life-55",
+          "time": "2024-05-05 20:00",
+          "senderId": "jp-kakyoin",
+          "body": "次は最初から呼べ。唐揚げは二人前で正解だった。"
+        },
+        {
+          "id": "life-56",
+          "time": "2026-10-18 10:00",
+          "senderId": "owner",
+          "body": "昨夜の録音だ。"
+        },
+        {
+          "id": "life-57",
+          "time": "2026-10-18 10:02",
+          "senderId": "jp-kakyoin",
+          "body": "ほぼお前の歌声しか聞こえない。"
+        }
+      ]
+    },
+    {
+      "id": "life-25",
+      "app": "messages",
+      "title": "森田 玲",
+      "participants": [
+        "owner",
+        "oldfriend"
+      ],
+      "messages": [
+        {
+          "id": "life-26",
+          "time": "2006-05-08 18:00",
+          "senderId": "oldfriend",
+          "body": "今度こそ時間どおり来いよ。"
+        },
+        {
+          "id": "life-27",
+          "time": "2026-06-12 20:12",
+          "senderId": "oldfriend",
+          "body": "今日、俺も実は話したいことがあった。"
+        },
+        {
+          "id": "life-28",
+          "time": "2026-06-12 20:14",
+          "senderId": "owner",
+          "body": "今電話していいか。"
+        },
+        {
+          "id": "life-29",
+          "time": "2026-08-02 21:00",
+          "senderId": "oldfriend",
+          "body": "卵どうなった？"
+        },
+        {
+          "id": "life-30",
+          "time": "2026-08-02 21:18",
+          "senderId": "owner",
+          "body": "食えるようになった。"
+        },
+        {
+          "id": "life-31",
+          "time": "2026-09-10 18:15",
+          "senderId": "oldfriend",
+          "body": "陶芸、19時。今週は逃げるな。"
+        },
+        {
+          "id": "life-32",
+          "time": "2026-09-24 12:20",
+          "senderId": "owner",
+          "body": "もう一人連れて行ってもいいか。"
+        },
+        {
+          "id": "life-33",
+          "time": "2026-10-09 23:12",
+          "senderId": "owner",
+          "body": "今日、西村に実験室の予約を見せられた。俺が返信していなかった。学生の前で予定を変えるなと言った直後だった。しかもその学生が予約表の見方を教えてくれた。"
+        },
+        {
+          "id": "life-34",
+          "time": "2026-10-10 08:20",
+          "senderId": "oldfriend",
+          "body": "お前もちゃんと謝れよ。"
+        },
+        {
+          "id": "life-35",
+          "time": "2026-11-21 19:00",
+          "senderId": "owner",
+          "body": "三か月、時々家を見てもらえるか。"
+        },
+        {
+          "id": "life-36",
+          "time": "2026-11-21 19:40",
+          "senderId": "oldfriend",
+          "body": "鍵渡せ。"
+        }
+      ]
+    },
+    {
+      "id": "life-37",
+      "app": "messages",
+      "title": "藤井 澪",
+      "participants": [
+        "owner",
+        "bookfriend"
+      ],
+      "messages": [
+        {
+          "id": "life-38",
+          "time": "2025-03-04 10:00",
+          "senderId": "bookfriend",
+          "body": "七ちゃんに貸した本、もし見つかったら。急ぎじゃないです。"
+        },
+        {
+          "id": "life-39",
+          "time": "2025-03-06 20:20",
+          "senderId": "owner",
+          "body": "見つかった。二ページ書き込みがある。"
+        },
+        {
+          "id": "life-40",
+          "time": "2025-03-06 20:30",
+          "senderId": "bookfriend",
+          "body": "あの子、私にはナナ先生って呼ばれてたんですよ。"
+        },
+        {
+          "id": "life-41",
+          "time": "2025-04-02 17:00",
+          "senderId": "bookfriend",
+          "body": "古書店に新しい棚ができてました。"
+        },
+        {
+          "id": "life-42",
+          "time": "2025-04-03 09:20",
+          "senderId": "owner",
+          "body": "海図の本が入っている。"
+        }
+      ]
+    },
+    {
+      "id": "life-43",
+      "app": "messages",
+      "title": "高橋 杏",
+      "participants": [
+        "owner",
+        "baker"
+      ],
+      "messages": [
+        {
+          "id": "life-44",
+          "time": "2025-08-02 10:00",
+          "senderId": "baker",
+          "body": "あの焼き型、使わせてもらってもいい？"
+        },
+        {
+          "id": "life-45",
+          "time": "2025-08-02 12:00",
+          "senderId": "owner",
+          "body": "玄関に置いておく。"
+        },
+        {
+          "id": "life-46",
+          "time": "2025-08-16 11:00",
+          "senderId": "baker",
+          "body": "また忘れたでしょ。"
+        },
+        {
+          "id": "life-47",
+          "time": "2025-08-16 11:20",
+          "senderId": "owner",
+          "body": "すまん。"
+        },
+        {
+          "id": "life-48",
+          "time": "2025-11-02 18:00",
+          "senderId": "baker",
+          "body": "第一号、真っ黒になった。"
+        },
+        {
+          "id": "life-49",
+          "time": "2025-11-02 18:17",
+          "senderId": "owner",
+          "body": "温度が高い。あいつも二回目でできた。"
+        }
+      ]
+    },
+    {
+      "id": "life-50",
+      "app": "messages",
+      "title": "伊藤 遥",
+      "participants": [
+        "owner",
+        "graduate"
+      ],
+      "messages": [
+        {
+          "id": "life-51",
+          "time": "2026-03-18 10:00",
+          "senderId": "graduate",
+          "body": "先生、この護岸は旧スライドの分類とは違います。現地で撮った写真をメールします。"
+        },
+        {
+          "id": "life-52",
+          "time": "2026-04-21 14:00",
+          "senderId": "graduate",
+          "body": "現場の住民説明、どう進めたらいいでしょう。"
+        },
+        {
+          "id": "life-53",
+          "time": "2026-04-21 15:00",
+          "senderId": "owner",
+          "body": "そこは君のほうが詳しい。俺ならまず聞く。"
         }
       ]
     }
   ],
   "content": {
-    "phone": [],
+    "phone": [
+      {
+        "id": "life-95",
+        "title": "森田 玲",
+        "body": "発信・3分",
+        "time": "2026-06-12 20:15",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-96",
+        "title": "森田 玲",
+        "body": "発信・47分",
+        "time": "2026-06-12 20:19",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-97",
+        "title": "花京院 典明",
+        "body": "発信・12分",
+        "time": "2024-05-04 15:10",
+        "kind": "text",
+        "meta": {}
+      }
+    ],
     "contacts": [],
     "photos": [],
     "camera": [],
-    "safari": [],
-    "notes": [],
+    "safari": [
+      {
+        "id": "life-88",
+        "title": "水族館ショップ",
+        "body": "営業時間 10:00–18:00。磁石売場は出口側。",
+        "time": "2008-07-19 02:10",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-89",
+        "title": "6分で作る卵料理",
+        "body": "再生履歴：7回",
+        "time": "2026-08-01 20:00",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-90",
+        "title": "堤岸閉鎖について・地域掲示板",
+        "body": "投稿：水曜の公聴会は何時に終わりますか？",
+        "time": "2026-09-16 22:20",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-91",
+        "title": "公聴会会場からの帰りのバス",
+        "body": "最終便と乗換を確認",
+        "time": "2026-09-16 22:25",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-92",
+        "title": "地方ラジオ・リクエスト番組",
+        "body": "保存済み放送一覧",
+        "time": "2026-10-02 02:00",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-93",
+        "title": "交通情報・朝の電話コーナー",
+        "body": "早朝授業についての学生の電話。共有済み。",
+        "time": "2026-10-07 02:00",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-94",
+        "title": "訪問先の冬の交通",
+        "body": "路線図・冬季運行案内",
+        "time": "2026-11-20 22:00",
+        "kind": "text",
+        "meta": {}
+      }
+    ],
+    "notes": [
+      {
+        "id": "life-80",
+        "title": "振込",
+        "body": "摘要：この前の分。金額の理由は不明。",
+        "time": "2018-02-06 21:00",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-81",
+        "title": "買い物（共有）",
+        "body": "卵\n牛乳",
+        "time": "2022-02-01 10:00",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-82",
+        "title": "買い物（共有）",
+        "body": "卵\n牛乳\n塩",
+        "time": "2024-05-06 10:00",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-83",
+        "title": "4107",
+        "body": "洗濯機修理受付番号",
+        "time": "2026-05-02 12:00",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-84",
+        "title": "卵",
+        "body": "弱火。先に全部用意する。フライ返しはもう買わない。",
+        "time": "2026-08-01 21:00",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-85",
+        "title": "堤岸・返信下書き",
+        "body": "閉鎖による観測への影響だけでなく、通行する住民の代替経路も示す必要がある。そもそも調査期間が短すぎる。",
+        "time": "2026-09-16 22:00",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-86",
+        "title": "訪問研究・申請下書き",
+        "body": "送信前。三か月家を空ける手配を確認する。",
+        "time": "2026-10-15 20:00",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-87",
+        "title": "出発前",
+        "body": "新しい場所の近くで泳げる所\n到着したら母に電話",
+        "time": "2026-11-22 10:00",
+        "kind": "text",
+        "meta": {}
+      }
+    ],
     "calendar": [
       {
         "id": "jotaro-cal-10-26-0830",
@@ -2020,6 +2571,46 @@
         "kind": "text",
         "time": "2026-12-18 11:00",
         "meta": {}
+      },
+      {
+        "id": "life-98",
+        "title": "陶芸",
+        "body": "",
+        "time": "2026-09-10 19:00",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-99",
+        "title": "陶芸",
+        "body": "市民工房",
+        "time": "2026-09-17 19:00",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-100",
+        "title": "陶芸",
+        "body": "市民工房",
+        "time": "2026-09-24 19:00",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-101",
+        "title": "ライブ",
+        "body": "一人で参加",
+        "time": "2026-10-17 19:00",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-102",
+        "title": "訪問研究へ出発",
+        "body": "乗車券予約済み",
+        "time": "2027-01-05 09:00",
+        "kind": "text",
+        "meta": {}
       }
     ],
     "mail": [
@@ -2571,6 +3162,139 @@
         "read": true,
         "outgoing": true,
         "folder": "已发送"
+      },
+      {
+        "id": "life-58",
+        "title": "火曜日の写真について",
+        "body": "火曜日の授業で見せていただいた海辺の写真をレポートで引用してもいいですか。出典も教えてください。",
+        "time": "2026-11-30 09:38",
+        "kind": "text",
+        "meta": {},
+        "sender": "山口 葵",
+        "read": false
+      },
+      {
+        "id": "life-59",
+        "title": "Re: 火曜日の写真について",
+        "body": "構わない。二枚一緒に使うこと。撮影：小七・空条承太郎、2017年8月14日。",
+        "time": "2026-11-30 09:40",
+        "kind": "text",
+        "meta": {},
+        "sender": "空条承太郎",
+        "read": true,
+        "folder": "已发送"
+      },
+      {
+        "id": "life-60",
+        "title": "火曜日の教室",
+        "body": "授業記録用の写真です。二枚目を映した瞬間、最前列の学生が隣の人を呼んでいました。",
+        "time": "2026-11-30 09:39",
+        "kind": "text",
+        "meta": {},
+        "sender": "佐藤 美咲",
+        "read": false
+      },
+      {
+        "id": "life-61",
+        "title": "匿名授業評価",
+        "body": "二ページ目からついていけませんでした。先生には直感的でも、初めて聞く私にはわかりません。",
+        "time": "2010-12-18 12:00",
+        "kind": "text",
+        "meta": {},
+        "sender": "教務課",
+        "read": false
+      },
+      {
+        "id": "life-62",
+        "title": "選考結果のお知らせ",
+        "body": "小七様、ご応募いただいた作品の掲載が決まりました。最終原稿をご確認ください。",
+        "time": "2019-05-02 10:00",
+        "kind": "text",
+        "meta": {},
+        "sender": "編集部",
+        "read": false
+      },
+      {
+        "id": "life-63",
+        "title": "海岸分類図の訂正",
+        "body": "現地写真と分類資料を添付します。旧版の図では人工護岸が自然海岸に分類されています。",
+        "time": "2026-03-18 10:10",
+        "kind": "text",
+        "meta": {},
+        "sender": "伊藤 遥",
+        "read": false
+      },
+      {
+        "id": "life-64",
+        "title": "実験室利用予定の確認",
+        "body": "6月24日にお送りした表へのご返信がありません。金曜までにご確認ください。",
+        "time": "2026-07-08 09:00",
+        "kind": "text",
+        "meta": {},
+        "sender": "西村 真紀",
+        "read": false
+      },
+      {
+        "id": "life-65",
+        "title": "Re: 実験室利用予定",
+        "body": "こちらの確認漏れでした。学生の前での発言も訂正します。申し訳ありません。",
+        "time": "2026-10-09 17:00",
+        "kind": "text",
+        "meta": {},
+        "sender": "空条承太郎",
+        "read": true,
+        "folder": "已发送"
+      },
+      {
+        "id": "life-66",
+        "title": "原稿の著者欄",
+        "body": "私の名前がない理由を教えてください。",
+        "time": "2026-10-20 11:00",
+        "kind": "text",
+        "meta": {},
+        "sender": "岡田 蓮",
+        "read": false
+      },
+      {
+        "id": "life-67",
+        "title": "Re: 原稿の著者欄",
+        "body": "採集、解析、図版作成の履歴を確認する。金曜に一緒に確認したい。",
+        "time": "2026-10-22 16:00",
+        "kind": "text",
+        "meta": {},
+        "sender": "空条承太郎",
+        "read": true,
+        "folder": "已发送"
+      },
+      {
+        "id": "life-68",
+        "title": "改訂稿の確認",
+        "body": "著者欄と貢献記載を確認しました。解析方法の段落にはまだ修正があります。",
+        "time": "2026-11-03 12:00",
+        "kind": "text",
+        "meta": {},
+        "sender": "岡田 蓮",
+        "read": false
+      },
+      {
+        "id": "life-69",
+        "title": "Visiting Scholar Invitation",
+        "body": "We are pleased to invite you for a three-month coastal research visit beginning in January. Please confirm your travel arrangements.",
+        "time": "2026-11-12 10:00",
+        "kind": "text",
+        "meta": {},
+        "sender": "Research Office",
+        "read": false
+      },
+      {
+        "id": "life-70",
+        "title": "乗車券予約完了",
+        "body": "2027年1月5日出発。予約確定。",
+        "time": "2026-11-24 10:00",
+        "kind": "text",
+        "meta": {},
+        "sender": "予約センター",
+        "read": false
       }
     ],
     "clock": [],
@@ -3042,9 +3766,106 @@
         "kind": "text",
         "folder": "私用",
         "meta": {}
+      },
+      {
+        "id": "life-103",
+        "title": "写真の引用元を送る",
+        "body": "",
+        "time": "2026-11-30 12:00",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-104",
+        "title": "岡田の方法節を確認",
+        "body": "",
+        "time": "2026-12-01 10:00",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-105",
+        "title": "森田に鍵を渡す",
+        "body": "",
+        "time": "2026-12-02 10:00",
+        "kind": "text",
+        "meta": {}
       }
     ],
-    "files": [],
+    "files": [
+      {
+        "id": "life-71",
+        "title": "BIO 241 初年度・講義ノート",
+        "body": "2頁：ここは直感的なはず。",
+        "time": "2010-09-01 09:00",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-72",
+        "title": "海岸観察・連続写真の記録",
+        "body": "10:02:11 岩礁が露出。10:02:49 波が岩礁を覆う。撮影者：小七、空条承太郎。",
+        "time": "2017-08-14 10:00",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-73",
+        "title": "応募原稿・印刷用",
+        "body": "余白とページ番号を修正。削除を提案された段落は著者が復元。",
+        "time": "2019-03-11 21:00",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-74",
+        "title": "BIO 241 海岸分類図 v4",
+        "body": "人工護岸の分類を訂正。現地写真・訂正協力：伊藤遥。",
+        "time": "2026-04-01 09:00",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-75",
+        "title": "研究計画 v1",
+        "body": "沿岸観測点を三か月で比較する。",
+        "time": "2026-10-21 10:00",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-76",
+        "title": "研究計画 v2",
+        "body": "現地チームとの共同解析と貢献記録を追加。",
+        "time": "2026-11-01 10:00",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-77",
+        "title": "沿岸研究・改訂稿",
+        "body": "著者：空条承太郎、岡田蓮。岡田：採集、解析、図版。方法節は再確認中。",
+        "time": "2026-11-03 10:00",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-78",
+        "title": "BIO 241 視点と時間",
+        "body": "1頁：この写真で最も見落としやすいものは何か。\n2頁：同じ一分間の次の写真。岩礁は波に覆われている。\n撮影：小七・空条承太郎。",
+        "time": "2026-11-24 08:00",
+        "kind": "text",
+        "meta": {}
+      },
+      {
+        "id": "life-79",
+        "title": "BIO 241 説明例",
+        "body": "学生の提案：コンビニのレシートで分類の基準を説明する。使用許可を取る。",
+        "time": "2026-11-25 10:00",
+        "kind": "text",
+        "meta": {}
+      }
+    ],
     "music": [],
     "maps": [],
     "weather": [],
