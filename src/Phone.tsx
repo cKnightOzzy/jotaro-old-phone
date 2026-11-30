@@ -1,3 +1,4 @@
+import { CanvasTeacher } from "./CanvasTeacher";
 import { StatusGlyph } from "./ios/StatusGlyph";
 import { SocialDetail, socialDetailApps } from "./skins/SocialDetails";
 import { NativeCalculator } from "./ios/Calculator";
@@ -1063,6 +1064,8 @@ function AppContent({
           onItem={read}
           onSettings={onSettings}
         />
+      ) : app.id === "canvas" ? (
+        <CanvasTeacher />
       ) : app.id === "calculator" && !detail ? (
         <NativeCalculator
           items={shown}
