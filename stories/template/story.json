@@ -3,7 +3,7 @@
   "id": "ui-test-phone-v2",
   "title": "捡手机",
   "description": "仅用于界面测试，不含剧情",
-  "revision": 4,
+  "revision": 5,
   "phone": {
     "owner": "空条承太郎",
     "date": "2026-10-25",
@@ -506,6 +506,30 @@
       "name": "Anne Foster",
       "phone": "",
       "bio": ""
+    },
+    {
+      "id": "jp-tanaka",
+      "name": "田中 直樹",
+      "phone": "",
+      "bio": ""
+    },
+    {
+      "id": "jp-sato",
+      "name": "佐藤 美咲",
+      "phone": "",
+      "bio": ""
+    },
+    {
+      "id": "jp-yamamoto",
+      "name": "山本 健一",
+      "phone": "",
+      "bio": ""
+    },
+    {
+      "id": "jp-kakyoin",
+      "name": "花京院 典明",
+      "phone": "",
+      "bio": ""
     }
   ],
   "chats": [
@@ -921,6 +945,190 @@
           "senderId": "acad-anne-foster"
         }
       ]
+    },
+    {
+      "id": "chat-jp-tanaka",
+      "app": "messages",
+      "title": "田中 直樹",
+      "participants": [
+        "owner",
+        "jp-tanaka"
+      ],
+      "messages": [
+        {
+          "id": "jp-tanaka-msg-0",
+          "body": "空条先生、先日の塩分データを拝見しました。Site B の値について少しお話しできますか。",
+          "senderId": "jp-tanaka"
+        },
+        {
+          "id": "jp-tanaka-msg-1",
+          "body": "月曜の16時なら空いています。降雨量の記録も送ります。",
+          "senderId": "owner"
+        },
+        {
+          "id": "jp-tanaka-msg-2",
+          "body": "ありがとうございます。こちらでも採水時刻を確認しておきます。",
+          "senderId": "jp-tanaka"
+        },
+        {
+          "id": "jp-tanaka-msg-3",
+          "body": "お願いします。",
+          "senderId": "owner"
+        },
+        {
+          "id": "jp-tanaka-msg-4",
+          "body": "共有フォルダに比較用のデータを追加しました。",
+          "senderId": "jp-tanaka"
+        },
+        {
+          "id": "jp-tanaka-msg-5",
+          "body": "確認しました。火曜にこちらの分を送ります。",
+          "senderId": "owner"
+        }
+      ]
+    },
+    {
+      "id": "chat-jp-sato",
+      "app": "messages",
+      "title": "佐藤 美咲",
+      "participants": [
+        "owner",
+        "jp-sato"
+      ],
+      "messages": [
+        {
+          "id": "jp-sato-msg-0",
+          "body": "空条先生、火曜のお昼は空いていますか？",
+          "senderId": "jp-sato"
+        },
+        {
+          "id": "jp-sato-msg-1",
+          "body": "12時半なら。",
+          "senderId": "owner"
+        },
+        {
+          "id": "jp-sato-msg-2",
+          "body": "では学内のカフェで。例の学生発表の件も相談させてください。",
+          "senderId": "jp-sato"
+        },
+        {
+          "id": "jp-sato-msg-3",
+          "body": "わかりました。",
+          "senderId": "owner"
+        },
+        {
+          "id": "jp-sato-msg-4",
+          "body": "カフェ、今日は奥の席が空いてます。",
+          "senderId": "jp-sato"
+        },
+        {
+          "id": "jp-sato-msg-5",
+          "body": "今行きます。",
+          "senderId": "owner"
+        }
+      ]
+    },
+    {
+      "id": "chat-jp-yamamoto",
+      "app": "messages",
+      "title": "山本 健一",
+      "participants": [
+        "owner",
+        "jp-yamamoto"
+      ],
+      "messages": [
+        {
+          "id": "jp-yamamoto-msg-0",
+          "body": "春学期のセミナーですが、沿岸生態系の回復をテーマにするのはいかがでしょう。",
+          "senderId": "jp-yamamoto"
+        },
+        {
+          "id": "jp-yamamoto-msg-1",
+          "body": "いいと思います。木曜に候補者を確認しましょう。",
+          "senderId": "owner"
+        },
+        {
+          "id": "jp-yamamoto-msg-2",
+          "body": "9時半で大丈夫ですか。",
+          "senderId": "jp-yamamoto"
+        },
+        {
+          "id": "jp-yamamoto-msg-3",
+          "body": "はい。",
+          "senderId": "owner"
+        },
+        {
+          "id": "jp-yamamoto-msg-4",
+          "body": "候補者のリストをメールしました。",
+          "senderId": "jp-yamamoto"
+        },
+        {
+          "id": "jp-yamamoto-msg-5",
+          "body": "受け取りました。",
+          "senderId": "owner"
+        }
+      ]
+    },
+    {
+      "id": "chat-jp-kakyoin",
+      "app": "messages",
+      "title": "花京院 典明",
+      "participants": [
+        "owner",
+        "jp-kakyoin"
+      ],
+      "messages": [
+        {
+          "id": "jp-kakyoin-msg-0",
+          "body": "承太郎、土曜空いてる？",
+          "senderId": "jp-kakyoin"
+        },
+        {
+          "id": "jp-kakyoin-msg-1",
+          "body": "午後なら。",
+          "senderId": "owner"
+        },
+        {
+          "id": "jp-kakyoin-msg-2",
+          "body": "コーヒーでもどうだ。前に話してた店、まだ行ってないだろ。",
+          "senderId": "jp-kakyoin"
+        },
+        {
+          "id": "jp-kakyoin-msg-3",
+          "body": "15時でいいか。",
+          "senderId": "owner"
+        },
+        {
+          "id": "jp-kakyoin-msg-4",
+          "body": "いいよ。今度はちゃんと休めよ。",
+          "senderId": "jp-kakyoin"
+        },
+        {
+          "id": "jp-kakyoin-msg-5",
+          "body": "余計なお世話だ。",
+          "senderId": "owner"
+        },
+        {
+          "id": "jp-kakyoin-msg-6",
+          "body": "ところで水槽のフィルター、交換した？",
+          "senderId": "jp-kakyoin"
+        },
+        {
+          "id": "jp-kakyoin-msg-7",
+          "body": "まだだ。",
+          "senderId": "owner"
+        },
+        {
+          "id": "jp-kakyoin-msg-8",
+          "body": "先週もそう言ってたぞ。",
+          "senderId": "jp-kakyoin"
+        },
+        {
+          "id": "jp-kakyoin-msg-9",
+          "body": "土曜に見る。",
+          "senderId": "owner"
+        }
+      ]
     }
   ],
   "content": {
@@ -986,11 +1194,768 @@
     ],
     "calendar": [
       {
-        "id": "test-item-calendar",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
+        "id": "jotaro-cal-10-26-0830",
+        "title": "Lab 4 データ確認",
+        "body": "Site B: 12.4 ppt。原記録と降雨量を照合。",
+        "sender": "空条承太郎",
         "kind": "text",
+        "time": "2026-10-26 08:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-10-26-1000",
+        "title": "BIO 241 — Lecture",
+        "body": "Estuarine gradients & freshwater input",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-10-26 10:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-10-26-1330",
+        "title": "Office Hours",
+        "body": "Science Building 312",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-10-26 13:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-10-26-1720",
+        "title": "クリーニング受取",
+        "body": "コート。引換券。",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-10-26 17:20",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-10-27-0900",
+        "title": "Estuary Project — Data Meeting",
+        "body": "Maya: updated figures",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-10-27 09:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-10-27-1400",
+        "title": "査読コメント提出",
+        "body": "添付ファイル確認",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-10-27 14:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-10-27-1830",
+        "title": "車両点検の予約",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-10-27 18:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-10-28-1000",
+        "title": "BIO 241 — Lecture",
+        "body": "Sampling design",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-10-28 10:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-10-28-1215",
+        "title": "学科ミーティング",
+        "body": "Spring scheduling",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-10-28 12:15",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-10-28-1530",
+        "title": "Lab 4 採点",
+        "body": "Figure 2",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-10-28 15:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-10-28-1900",
+        "title": "食料品",
+        "body": "コーヒー、卵、米、洗剤",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-10-28 19:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-10-29-0800",
+        "title": "Field Station",
+        "body": "Conductivity probe、予備電池",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-10-29 08:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-10-29-1300",
+        "title": "Michael — Manuscript Call",
+        "body": "Methods / reviewer response",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-10-29 13:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-10-29-1630",
+        "title": "歯科予約の変更",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-10-29 16:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-10-30-0900",
+        "title": "BIO 241 — Data Workshop",
+        "body": "Shore lab の代替。Lab 4 field notes。",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-10-30 09:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-10-30-1400",
+        "title": "Lab 4 採点・返却",
+        "body": "Canvas rubric",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-10-30 14:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-10-30-1745",
+        "title": "郵便局",
+        "body": "書類発送、書留受取",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-10-30 17:45",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-10-31-1030",
+        "title": "車両点検",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-10-31 10:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-10-31-1600",
+        "title": "水槽メンテナンス",
+        "body": "換水、フィルター確認",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-10-31 16:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-01-1800",
+        "title": "翌週の講義準備",
+        "body": "Food webs",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-01 18:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-02-1000",
+        "title": "BIO 241 — Lecture",
+        "body": "Marine food webs",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-02 10:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-02-1330",
+        "title": "Office Hours",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-02 13:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-02-1600",
+        "title": "Research Budget Review",
+        "body": "Field supplies",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-02 16:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-03-0830",
+        "title": "Field Sampling — Site A/B",
+        "body": "潮汐確認、反復試料、水温",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-03 08:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-03-1430",
+        "title": "Maya — Thesis Check-in",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-03 14:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-03-1815",
+        "title": "薬局",
+        "body": "日用品、絆創膏",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-03 18:15",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-04-1000",
+        "title": "BIO 241 — Lecture",
+        "body": "Trophic cascades",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-04 10:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-04-1200",
+        "title": "Faculty Search Lunch",
+        "body": "13:00 research talk",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-04 12:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-04-1530",
+        "title": "Manuscript Revision",
+        "body": "Figure 3 legend",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-04 15:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-05-0900",
+        "title": "Graduate Seminar",
+        "body": "Coastal disturbance",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-05 09:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-05-1130",
+        "title": "Equipment Order",
+        "body": "校正液、採水瓶、ラベル",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-05 11:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-05-1700",
+        "title": "管理会社へ連絡",
+        "body": "台所の水漏れ",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-05 17:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-06-0900",
+        "title": "BIO 241 — Lab",
+        "body": "Plankton identification",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-06 09:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-06-1300",
+        "title": "Anne — Grant Meeting",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-06 13:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-06-1600",
+        "title": "推薦状提出",
+        "body": "提出確認",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-06 16:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-07-0900",
+        "title": "修理立会い",
+        "body": "台所の蛇口、12時まで",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-07 09:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-07-1530",
+        "title": "図書館返却",
+        "body": "ILL 2冊",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-07 15:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-08-1100",
+        "title": "家族に電話",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-08 11:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-08-1830",
+        "title": "洗濯",
+        "body": "実験着は別",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-08 18:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-09-1000",
+        "title": "BIO 241 — Lecture",
+        "body": "Marine biodiversity",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-09 10:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-09-1330",
+        "title": "Office Hours",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-09 13:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-09-1630",
+        "title": "Lab 5 課題公開",
+        "body": "Identification key",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-09 16:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-10-0900",
+        "title": "Manuscript Revision",
+        "body": "Michael の修正、Figure 3",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-10 09:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-10-1300",
+        "title": "Noah — Research Meeting",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-10 13:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-10-1730",
+        "title": "歯科",
+        "body": "定期検診",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-10 17:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-11-1400",
+        "title": "研究時間",
+        "body": "会議不可",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-11 14:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-12-0930",
+        "title": "Coastal Ecology Seminar",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-12 09:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-12-1500",
+        "title": "Lab Safety Training",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-12 15:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-13-0900",
+        "title": "BIO 241 — Lab",
+        "body": "Biodiversity survey",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-13 09:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-13-1400",
+        "title": "Grant Draft — Internal Deadline",
+        "body": "Anne にPDF送付",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-13 14:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-14-1100",
+        "title": "冬用タイヤ確認",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-14 11:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-15-1900",
+        "title": "請求書・経費精算",
+        "body": "走行距離、駐車料金、領収書",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-15 19:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-16-1000",
+        "title": "BIO 241 — Lecture",
+        "body": "Species interactions",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-16 10:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-16-1330",
+        "title": "Office Hours",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-16 13:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-16-1600",
+        "title": "田中先生とオンライン打合せ",
+        "body": "共同研究の試料データ",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-16 16:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-17-0900",
+        "title": "Field Station — Sample Inventory",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-17 09:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-17-1230",
+        "title": "佐藤先生と昼食",
+        "body": "学内カフェ",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-17 12:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-17-1500",
+        "title": "Lab 5 採点",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-17 15:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-18-1000",
+        "title": "BIO 241 — Lecture",
+        "body": "Coastal conservation",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-18 10:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-18-1400",
+        "title": "Grant Budget Revision",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-18 14:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-18-1800",
+        "title": "電球を買う",
+        "body": "玄関",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-18 18:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-19-0930",
+        "title": "山本先生 — Seminar Planning",
+        "body": "春学期の招待講演",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-19 09:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-19-1300",
+        "title": "Graduate Advising",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-19 13:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-19-1730",
+        "title": "車の登録更新",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-19 17:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-20-0900",
+        "title": "BIO 241 — Lab",
+        "body": "Survey data analysis",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-20 09:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-20-1400",
+        "title": "Research Group Meeting",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-20 14:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-20-1630",
+        "title": "来週の休講案内",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-20 16:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-21-1000",
+        "title": "水槽メンテナンス",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-21 10:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-21-1500",
+        "title": "花京院とコーヒー",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-21 15:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-22-1800",
+        "title": "講義資料整理",
+        "body": "期末課題の説明を更新",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-22 18:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-23-1000",
+        "title": "BIO 241 — Lecture",
+        "body": "Restoration ecology",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-23 10:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-23-1330",
+        "title": "Office Hours",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-23 13:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-23-1600",
+        "title": "査読修正版確認",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-23 16:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-24-0900",
+        "title": "共同研究データ送付",
+        "body": "田中先生",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-24 09:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-24-1400",
+        "title": "Lab 5 成績確認",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-24 14:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-24-1830",
+        "title": "食料品",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-24 18:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-25-1000",
+        "title": "原稿最終確認",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-25 10:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-25-1500",
+        "title": "研究室施錠・機器確認",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-25 15:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-27-1100",
+        "title": "論文を読む",
+        "body": "Coastal resilience",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-27 11:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-28-1030",
+        "title": "掃除・洗濯",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-28 10:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-28-1600",
+        "title": "水槽フィルター確認",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-28 16:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-29-1800",
+        "title": "翌週の準備",
+        "body": "期末課題、メール返信",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-29 18:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-30-1000",
+        "title": "BIO 241 — Lecture",
+        "body": "Course synthesis",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-30 10:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-30-1330",
+        "title": "Office Hours",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-30 13:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-11-30-1600",
+        "title": "研究費精算締切",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-11-30 16:00",
         "meta": {}
       }
     ],
@@ -1393,6 +2358,155 @@
         "meta": {
           "to": "Michael Reed"
         },
+        "folder": "已发送"
+      },
+      {
+        "id": "jotaro-extra-mail-1",
+        "title": "河口域の塩分データについて",
+        "sender": "田中 直樹",
+        "body": "空条先生\n\nSite B の測定値について、採水時刻と直前の降雨量を比較したいと考えています。来週オンラインでお時間をいただけますでしょうか。\n\n田中",
+        "kind": "text",
+        "read": false,
+        "outgoing": false
+      },
+      {
+        "id": "jotaro-extra-mail-2",
+        "title": "Re: 河口域の塩分データについて",
+        "sender": "空条承太郎",
+        "body": "田中先生\n\n月曜16時でお願いします。降雨量の記録を添付資料にまとめます。\n\n空条",
+        "kind": "text",
+        "read": true,
+        "outgoing": true,
+        "folder": "已发送"
+      },
+      {
+        "id": "jotaro-extra-mail-3",
+        "title": "春学期セミナーの講演者候補",
+        "sender": "山本 健一",
+        "body": "空条先生\n\n候補者を三名に絞りました。木曜の打合せで研究テーマと日程をご相談できれば幸いです。\n\n山本",
+        "kind": "text",
+        "read": false,
+        "outgoing": false
+      },
+      {
+        "id": "jotaro-extra-mail-4",
+        "title": "学生発表の評価基準について",
+        "sender": "佐藤 美咲",
+        "body": "空条先生\n\n火曜のお昼に、合同発表会の評価基準について少しご相談させてください。資料は当日持参します。\n\n佐藤",
+        "kind": "text",
+        "read": false,
+        "outgoing": false
+      },
+      {
+        "id": "jotaro-extra-mail-5",
+        "title": "Lab 5 identification key",
+        "sender": "Emily Chen",
+        "body": "Dear Professor Kujo,\n\nWill the identification key used in lab also be available for the final project? I would like to check two specimens before submitting my survey.\n\nEmily",
+        "kind": "text",
+        "read": false,
+        "outgoing": false
+      },
+      {
+        "id": "jotaro-extra-mail-6",
+        "title": "Re: Lab 5 identification key",
+        "sender": "空条承太郎",
+        "body": "Emily,\n\nYes. Use the version posted with Lab 5 in Canvas. Include your uncertainty if the specimen cannot be identified to species.\n\nJ. Kujo",
+        "kind": "text",
+        "read": true,
+        "outgoing": true,
+        "folder": "已发送"
+      },
+      {
+        "id": "jotaro-extra-mail-7",
+        "title": "Grant budget: equipment justification",
+        "sender": "Anne Foster",
+        "body": "Jotaro,\n\nCould you separate replacement supplies from new equipment in the budget justification? The internal review team needs the revised PDF by Wednesday.\n\nAnne",
+        "kind": "text",
+        "read": false,
+        "outgoing": false
+      },
+      {
+        "id": "jotaro-extra-mail-8",
+        "title": "Re: Grant budget: equipment justification",
+        "sender": "空条承太郎",
+        "body": "Anne,\n\nI'll revise the equipment section and send the PDF Wednesday morning.\n\nJotaro",
+        "kind": "text",
+        "read": true,
+        "outgoing": true,
+        "folder": "已发送"
+      },
+      {
+        "id": "jotaro-extra-mail-9",
+        "title": "Figure 3 and revised methods",
+        "sender": "Michael Reed",
+        "body": "Jotaro,\n\nThe updated figure is in the shared folder. I added the sampling dates to the methods, but please check the wording on the rainfall comparison.\n\nMichael",
+        "kind": "text",
+        "read": false,
+        "outgoing": false
+      },
+      {
+        "id": "jotaro-extra-mail-10",
+        "title": "Summer research application follow-up",
+        "sender": "Noah Williams",
+        "body": "Dear Professor Kujo,\n\nThank you for meeting with me. Would a short proposal focused on estuarine monitoring be appropriate for the summer application?\n\nNoah",
+        "kind": "text",
+        "read": false,
+        "outgoing": false
+      },
+      {
+        "id": "jotaro-extra-mail-11",
+        "title": "Re: Summer research application follow-up",
+        "sender": "空条承太郎",
+        "body": "Noah,\n\nYes. Narrow the question to something you can measure within the summer sampling period. Send me a one-page outline next week.\n\nJ. Kujo",
+        "kind": "text",
+        "read": true,
+        "outgoing": true,
+        "folder": "已发送"
+      },
+      {
+        "id": "jotaro-extra-mail-12",
+        "title": "Spring teaching availability",
+        "sender": "Department Administration",
+        "body": "Dear faculty,\n\nPlease confirm your spring teaching availability and any laboratory scheduling constraints before the end of the month.\n\nDepartment Office",
+        "kind": "text",
+        "read": false,
+        "outgoing": false
+      },
+      {
+        "id": "jotaro-extra-mail-13",
+        "title": "Sample freezer inventory",
+        "sender": "Field Station",
+        "body": "Professor Kujo,\n\nThe updated inventory sheet is ready for review. Please verify the labels for the November estuary samples before the next collection.\n\nField Station",
+        "kind": "text",
+        "read": false,
+        "outgoing": false
+      },
+      {
+        "id": "jotaro-extra-mail-14",
+        "title": "Kitchen faucet repair confirmation",
+        "sender": "Building Management",
+        "body": "Your maintenance visit is scheduled for November 7, between 9 AM and noon. Please ensure the area beneath the sink is accessible.",
+        "kind": "text",
+        "read": false,
+        "outgoing": false
+      },
+      {
+        "id": "jotaro-extra-mail-15",
+        "title": "Interlibrary loan items due",
+        "sender": "Library Resource Sharing",
+        "body": "Two interlibrary loan items are due November 7. Please return them at the service desk or request a renewal before the due date.",
+        "kind": "text",
+        "read": false,
+        "outgoing": false
+      },
+      {
+        "id": "jotaro-extra-mail-16",
+        "title": "共同研究データの送付",
+        "sender": "空条承太郎",
+        "body": "田中先生\n\nこちらの採水記録と降雨量の比較表を共有フォルダに追加しました。測定条件の違いについては注記をご確認ください。\n\n空条",
+        "kind": "text",
+        "read": true,
+        "outgoing": true,
         "folder": "已发送"
       }
     ],
