@@ -953,3 +953,7 @@
   font-size: 12px;
 }
 
+
+/* Custom ocean wallpaper */
+.phone-screen.wallpaper-ocean { background: #050910 url("../public/Unknown.jpeg") center center / cover no-repeat !important; }
+.phone-screen.wallpaper-ocean .wallpaper-orb { display: none; }
