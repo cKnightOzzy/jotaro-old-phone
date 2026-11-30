@@ -3,7 +3,7 @@
   "id": "ui-test-phone-v2",
   "title": "捡手机",
   "description": "仅用于界面测试，不含剧情",
-  "revision": 5,
+  "revision": 6,
   "phone": {
     "owner": "空条承太郎",
     "date": "2026-10-25",
@@ -169,8 +169,8 @@
     {
       "id": "reminders",
       "name": "リマインダー",
-      "installed": false,
-      "visible": false,
+      "installed": true,
+      "visible": true,
       "dock": false,
       "folder": "",
       "icon": ""
@@ -1786,6 +1786,240 @@
         "kind": "text",
         "time": "2026-11-30 16:00",
         "meta": {}
+      },
+      {
+        "id": "jotaro-cal-12-01-0900",
+        "title": "BIO 241 講義準備",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-12-01 09:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-12-01-1400",
+        "title": "研究室ミーティング",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-12-01 14:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-12-02-1000",
+        "title": "沿岸サンプル分析",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-12-02 10:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-12-02-1500",
+        "title": "推薦状執筆",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-12-02 15:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-12-03-0930",
+        "title": "BIO 241 講義",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-12-03 09:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-12-03-1330",
+        "title": "Office Hours",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-12-03 13:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-12-04-1000",
+        "title": "期末試験問題の確認",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-12-04 10:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-12-04-1500",
+        "title": "共同研究打ち合わせ",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-12-04 15:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-12-05-1100",
+        "title": "車の点検",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-12-05 11:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-12-06-1600",
+        "title": "買い出し",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-12-06 16:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-12-07-0900",
+        "title": "BIO 241 最終週準備",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-12-07 09:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-12-07-1400",
+        "title": "TA 採点会議",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-12-07 14:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-12-08-1000",
+        "title": "研究データ整理",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-12-08 10:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-12-08-1530",
+        "title": "学科会議",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-12-08 15:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-12-09-0930",
+        "title": "BIO 241 復習",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-12-09 09:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-12-09-1330",
+        "title": "Office Hours",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-12-09 13:30",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-12-10-1000",
+        "title": "論文修正",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-12-10 10:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-12-10-1600",
+        "title": "研究費書類確認",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-12-10 16:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-12-11-0900",
+        "title": "期末試験準備",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-12-11 09:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-12-11-1400",
+        "title": "研究室清掃",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-12-11 14:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-12-12-1100",
+        "title": "歯科予約",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-12-12 11:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-12-14-1000",
+        "title": "期末レポート採点",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-12-14 10:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-12-15-1300",
+        "title": "TA 採点確認",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-12-15 13:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-12-16-1000",
+        "title": "成績集計",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-12-16 10:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-12-17-1400",
+        "title": "研究打ち合わせ",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-12-17 14:00",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-cal-12-18-1100",
+        "title": "成績提出確認",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "time": "2026-12-18 11:00",
+        "meta": {}
       }
     ],
     "mail": [
@@ -2340,7 +2574,476 @@
       }
     ],
     "clock": [],
-    "reminders": [],
+    "reminders": [
+      {
+        "id": "jotaro-rem-001",
+        "title": "Lab 4の塩分データを再確認",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "BIO 241",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-002",
+        "title": "欠席者の提出物を確認",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "BIO 241",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-003",
+        "title": "採点基準を見直す",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "BIO 241",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-004",
+        "title": "再提出の期限を連絡",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "BIO 241",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-005",
+        "title": "期末試験の問題を校正",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "BIO 241",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-006",
+        "title": "Office Hoursの予約を確認",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "BIO 241",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-007",
+        "title": "TAに採点分担を送る",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "BIO 241",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-008",
+        "title": "実習器具の返却を確認",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "BIO 241",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-009",
+        "title": "学生の質問に返信",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "BIO 241",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-010",
+        "title": "成績入力の締切を確認",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "BIO 241",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-011",
+        "title": "講義スライドを修正",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "BIO 241",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-012",
+        "title": "参考文献を学生に共有",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "BIO 241",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-013",
+        "title": "採水ボトルを洗浄",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "研究",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-014",
+        "title": "塩分計を校正",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "研究",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-015",
+        "title": "水温ロガーの電池交換",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "研究",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-016",
+        "title": "Lab 4の外れ値を確認",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "研究",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-017",
+        "title": "サンプル番号を照合",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "研究",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-018",
+        "title": "冷凍庫の在庫を確認",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "研究",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-019",
+        "title": "調査船の予約を確認",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "研究",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-020",
+        "title": "潮汐表を確認",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "研究",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-021",
+        "title": "採集許可証の期限を確認",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "研究",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-022",
+        "title": "共同研究者に図表を送る",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "研究",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-023",
+        "title": "論文の査読コメントを整理",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "研究",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-024",
+        "title": "研究費の領収書を提出",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "研究",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-025",
+        "title": "データをバックアップ",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "研究",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-026",
+        "title": "顕微鏡の点検を依頼",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "研究",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-027",
+        "title": "標本写真のファイル名を統一",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "研究",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-028",
+        "title": "研究室ミーティングの議題を送る",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "研究",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-029",
+        "title": "推薦状の下書きを仕上げる",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "大学",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-030",
+        "title": "図書館の本を返却",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "大学",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-031",
+        "title": "学科会議の資料を読む",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "大学",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-032",
+        "title": "出張精算の状況を確認",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "大学",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-033",
+        "title": "来学期のシラバスを提出",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "大学",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-034",
+        "title": "研究倫理研修の期限を確認",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "大学",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-035",
+        "title": "学科事務に返信",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "大学",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-036",
+        "title": "プリンターの用紙を補充",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "大学",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-037",
+        "title": "車検の予約を確認",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "私用",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-038",
+        "title": "歯科に電話",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "私用",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-039",
+        "title": "クリーニングを受け取る",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "私用",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-040",
+        "title": "コーヒー豆を買う",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "私用",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-041",
+        "title": "洗剤を買う",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "私用",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-042",
+        "title": "修理業者に折り返す",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "私用",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-043",
+        "title": "郵便物を確認",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "私用",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-044",
+        "title": "電球を交換",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "私用",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-045",
+        "title": "傘を研究室から持ち帰る",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "私用",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-046",
+        "title": "冷蔵庫の中を整理",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "私用",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-047",
+        "title": "携帯の充電器を探す",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "私用",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-048",
+        "title": "母に折り返す",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "私用",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-049",
+        "title": "徐倫に連絡",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "私用",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-050",
+        "title": "ガソリンを入れる",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "私用",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-051",
+        "title": "冬用のコートを出す",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "私用",
+        "meta": {}
+      },
+      {
+        "id": "jotaro-rem-052",
+        "title": "鍵の予備を確認",
+        "body": "",
+        "sender": "空条承太郎",
+        "kind": "text",
+        "folder": "私用",
+        "meta": {}
+      }
+    ],
     "files": [],
     "music": [],
     "maps": [],
