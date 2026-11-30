@@ -253,6 +253,12 @@
       "name": "测试联系人",
       "phone": "",
       "bio": "这是一条测试内容。"
+    },
+    {
+      "id": "wife",
+      "name": "小七",
+      "phone": "",
+      "bio": ""
     }
   ],
   "chats": [
@@ -267,22 +273,6 @@
       "messages": [
         {
           "id": "test-message-messages",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
-        }
-      ]
-    },
-    {
-      "id": "test-chat-wechat",
-      "app": "wechat",
-      "title": "测试会话",
-      "participants": [
-        "owner",
-        "test-contact"
-      ],
-      "messages": [
-        {
-          "id": "test-message-wechat",
           "body": "这是一条测试消息。",
           "senderId": "test-contact"
         }
@@ -401,6 +391,97 @@
         {
           "id": "test-reply-kakao",
           "body": "这是一条测试回复。",
+          "senderId": "owner"
+        }
+      ]
+    },
+    {
+      "id": "wechat-wife",
+      "app": "wechat",
+      "title": "小七",
+      "participants": [
+        "owner",
+        "wife"
+      ],
+      "messages": [
+        {
+          "id": "wife-msg-1",
+          "body": "你下班顺路买盒鸡蛋",
+          "senderId": "wife"
+        },
+        {
+          "id": "wife-msg-2",
+          "body": "好。",
+          "senderId": "owner"
+        },
+        {
+          "id": "wife-msg-3",
+          "body": "还有牛奶",
+          "senderId": "wife"
+        },
+        {
+          "id": "wife-msg-4",
+          "body": "等下我看看冰箱",
+          "senderId": "wife"
+        },
+        {
+          "id": "wife-msg-5",
+          "body": "看完一起发。",
+          "senderId": "owner"
+        },
+        {
+          "id": "wife-msg-6",
+          "body": "哈哈哈哈哈哈",
+          "senderId": "wife"
+        },
+        {
+          "id": "wife-msg-7",
+          "body": "没了 就这两个",
+          "senderId": "wife"
+        },
+        {
+          "id": "wife-msg-8",
+          "body": "嗯。",
+          "senderId": "owner"
+        },
+        {
+          "id": "wife-msg-9",
+          "body": "你拿我充电器了吗",
+          "senderId": "wife"
+        },
+        {
+          "id": "wife-msg-10",
+          "body": "书房桌上。",
+          "senderId": "owner"
+        },
+        {
+          "id": "wife-msg-11",
+          "body": "那是你的",
+          "senderId": "wife"
+        },
+        {
+          "id": "wife-msg-12",
+          "body": "先用。",
+          "senderId": "owner"
+        },
+        {
+          "id": "wife-msg-13",
+          "body": "我的呢",
+          "senderId": "wife"
+        },
+        {
+          "id": "wife-msg-14",
+          "body": "我包里。",
+          "senderId": "owner"
+        },
+        {
+          "id": "wife-msg-15",
+          "body": "空条承太郎",
+          "senderId": "wife"
+        },
+        {
+          "id": "wife-msg-16",
+          "body": "回去给你。",
           "senderId": "owner"
         }
       ]
