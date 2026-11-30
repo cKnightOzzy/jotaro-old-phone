@@ -3,7 +3,7 @@
   "id": "ui-test-phone-v2",
   "title": "捡手机",
   "description": "仅用于界面测试，不含剧情",
-  "revision": 3,
+  "revision": 4,
   "phone": {
     "owner": "空条承太郎",
     "date": "2026-10-25",
@@ -24,7 +24,7 @@
     },
     {
       "id": "canvas",
-      "name": "Canvas Teacher",
+      "name": "Canvas",
       "installed": true,
       "visible": true,
       "dock": false,
@@ -1013,7 +1013,8 @@
         "read": true,
         "meta": {
           "to": "Emily Chen"
-        }
+        },
+        "folder": "已发送"
       },
       {
         "id": "academic-mail-3",
@@ -1033,7 +1034,8 @@
         "read": true,
         "meta": {
           "to": "Daniel Brooks"
-        }
+        },
+        "folder": "已发送"
       },
       {
         "id": "academic-mail-5",
@@ -1053,7 +1055,8 @@
         "read": true,
         "meta": {
           "to": "Maya Patel"
-        }
+        },
+        "folder": "已发送"
       },
       {
         "id": "academic-mail-7",
@@ -1073,7 +1076,8 @@
         "read": true,
         "meta": {
           "to": "Laura Bennett"
-        }
+        },
+        "folder": "已发送"
       },
       {
         "id": "academic-mail-9",
@@ -1101,7 +1105,8 @@
         "read": true,
         "meta": {
           "to": "Noah Williams"
-        }
+        },
+        "folder": "已发送"
       },
       {
         "id": "academic-mail-12",
@@ -1121,7 +1126,8 @@
         "read": true,
         "meta": {
           "to": "Sofia Martinez"
-        }
+        },
+        "folder": "已发送"
       },
       {
         "id": "academic-mail-14",
@@ -1141,7 +1147,8 @@
         "read": true,
         "meta": {
           "to": "Alex Kim"
-        }
+        },
+        "folder": "已发送"
       },
       {
         "id": "academic-mail-16",
@@ -1169,7 +1176,8 @@
         "read": true,
         "meta": {
           "to": "Michael Reed"
-        }
+        },
+        "folder": "已发送"
       },
       {
         "id": "academic-mail-19",
@@ -1189,7 +1197,8 @@
         "read": true,
         "meta": {
           "to": "Maya Patel"
-        }
+        },
+        "folder": "已发送"
       },
       {
         "id": "academic-mail-21",
@@ -1217,7 +1226,8 @@
         "read": true,
         "meta": {
           "to": "Grace Liu"
-        }
+        },
+        "folder": "已发送"
       },
       {
         "id": "academic-mail-24",
@@ -1237,7 +1247,8 @@
         "read": true,
         "meta": {
           "to": "Laura Bennett"
-        }
+        },
+        "folder": "已发送"
       },
       {
         "id": "academic-mail-26",
@@ -1265,7 +1276,8 @@
         "read": true,
         "meta": {
           "to": "Noah Williams"
-        }
+        },
+        "folder": "已发送"
       },
       {
         "id": "academic-mail-29",
@@ -1293,7 +1305,8 @@
         "read": true,
         "meta": {
           "to": "Anne Foster"
-        }
+        },
+        "folder": "已发送"
       },
       {
         "id": "academic-mail-32",
@@ -1329,7 +1342,8 @@
         "read": true,
         "meta": {
           "to": "Maya Patel"
-        }
+        },
+        "folder": "已发送"
       },
       {
         "id": "academic-mail-36",
@@ -1357,7 +1371,8 @@
         "read": true,
         "meta": {
           "to": "Daniel Brooks"
-        }
+        },
+        "folder": "已发送"
       },
       {
         "id": "academic-mail-39",
@@ -1377,7 +1392,8 @@
         "read": true,
         "meta": {
           "to": "Michael Reed"
-        }
+        },
+        "folder": "已发送"
       }
     ],
     "clock": [
