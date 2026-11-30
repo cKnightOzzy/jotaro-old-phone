@@ -527,11 +527,26 @@
         {
           "id": "acad-sms-0-3",
           "body": "Also your coffee is still in the microwave.",
-          "senderId": "owner"
+          "senderId": "acad-laura-bennett"
         },
         {
           "id": "acad-sms-0-4",
           "body": "Throw it out.",
+          "senderId": "owner"
+        },
+        {
+          "id": "acad-sms-4-0",
+          "body": "The wind is getting worse out here.",
+          "senderId": "acad-laura-bennett"
+        },
+        {
+          "id": "acad-sms-4-1",
+          "body": "Cancel the shore lab. I'll notify the students.",
+          "senderId": "owner"
+        },
+        {
+          "id": "acad-sms-4-2",
+          "body": "Will do. I'll tell the TAs.",
           "senderId": "acad-laura-bennett"
         }
       ]
@@ -559,6 +574,26 @@
           "id": "acad-sms-1-2",
           "body": "Ah got it!",
           "senderId": "acad-maya-patel"
+        },
+        {
+          "id": "acad-sms-5-0",
+          "body": "The freezer alarm went off. I'm in the lab now.",
+          "senderId": "acad-maya-patel"
+        },
+        {
+          "id": "acad-sms-5-1",
+          "body": "Keep the door closed. What's the display reading?",
+          "senderId": "owner"
+        },
+        {
+          "id": "acad-sms-5-2",
+          "body": "-17.8 and dropping again.",
+          "senderId": "acad-maya-patel"
+        },
+        {
+          "id": "acad-sms-5-3",
+          "body": "Call facilities and log the reading. I'll be there in ten minutes.",
+          "senderId": "owner"
         }
       ]
     },
@@ -590,6 +625,31 @@
           "id": "acad-sms-2-3",
           "body": "Don't touch it.",
           "senderId": "owner"
+        },
+        {
+          "id": "acad-sms-6-0",
+          "body": "Did you submit your course schedule yet",
+          "senderId": "acad-michael-reed"
+        },
+        {
+          "id": "acad-sms-6-1",
+          "body": "Yes.",
+          "senderId": "owner"
+        },
+        {
+          "id": "acad-sms-6-2",
+          "body": "How",
+          "senderId": "acad-michael-reed"
+        },
+        {
+          "id": "acad-sms-6-3",
+          "body": "Emailed Anne.",
+          "senderId": "owner"
+        },
+        {
+          "id": "acad-sms-6-4",
+          "body": "Right. Of course.",
+          "senderId": "acad-michael-reed"
         }
       ]
     },
@@ -616,99 +676,6 @@
           "id": "acad-sms-3-2",
           "body": "That worked. Thanks!",
           "senderId": "acad-noah-williams"
-        }
-      ]
-    },
-    {
-      "id": "academic-sms-4",
-      "app": "messages",
-      "title": "Laura Bennett",
-      "participants": [
-        "owner",
-        "acad-laura-bennett"
-      ],
-      "messages": [
-        {
-          "id": "acad-sms-4-0",
-          "body": "The wind is getting worse out here.",
-          "senderId": "acad-laura-bennett"
-        },
-        {
-          "id": "acad-sms-4-1",
-          "body": "Cancel the shore lab. I'll notify the students.",
-          "senderId": "owner"
-        },
-        {
-          "id": "acad-sms-4-2",
-          "body": "Will do. I'll tell the TAs.",
-          "senderId": "acad-laura-bennett"
-        }
-      ]
-    },
-    {
-      "id": "academic-sms-5",
-      "app": "messages",
-      "title": "Maya Patel",
-      "participants": [
-        "owner",
-        "acad-maya-patel"
-      ],
-      "messages": [
-        {
-          "id": "acad-sms-5-0",
-          "body": "The freezer alarm went off. I'm in the lab now.",
-          "senderId": "acad-maya-patel"
-        },
-        {
-          "id": "acad-sms-5-1",
-          "body": "Keep the door closed. What's the display reading?",
-          "senderId": "owner"
-        },
-        {
-          "id": "acad-sms-5-2",
-          "body": "-17.8 and dropping again.",
-          "senderId": "acad-maya-patel"
-        },
-        {
-          "id": "acad-sms-5-3",
-          "body": "Call facilities and log the reading. I'll be there in ten minutes.",
-          "senderId": "owner"
-        }
-      ]
-    },
-    {
-      "id": "academic-sms-6",
-      "app": "messages",
-      "title": "Michael Reed",
-      "participants": [
-        "owner",
-        "acad-michael-reed"
-      ],
-      "messages": [
-        {
-          "id": "acad-sms-6-0",
-          "body": "Did you submit your course schedule yet",
-          "senderId": "acad-michael-reed"
-        },
-        {
-          "id": "acad-sms-6-1",
-          "body": "Yes.",
-          "senderId": "owner"
-        },
-        {
-          "id": "acad-sms-6-2",
-          "body": "How",
-          "senderId": "acad-michael-reed"
-        },
-        {
-          "id": "acad-sms-6-3",
-          "body": "Emailed Anne.",
-          "senderId": "owner"
-        },
-        {
-          "id": "acad-sms-6-4",
-          "body": "Right. Of course.",
-          "senderId": "acad-michael-reed"
         }
       ]
     },
