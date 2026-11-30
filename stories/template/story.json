@@ -13,7 +13,10 @@
     "wallpaper": "ocean"
   },
   "installedApps": [
-    "appstore",
+    {
+      "id": "appstore",
+      "name": "App Store"
+    },
     {
       "id": "wechat",
       "name": "微信",
@@ -32,34 +35,91 @@
       "folder": "",
       "icon": ""
     },
-    "phone",
-    "messages",
-    "contacts",
-    "photos",
+    {
+      "id": "phone",
+      "name": "電話"
+    },
+    {
+      "id": "messages",
+      "name": "メッセージ"
+    },
+    {
+      "id": "contacts",
+      "name": "連絡先"
+    },
+    {
+      "id": "photos",
+      "name": "写真"
+    },
     {
       "id": "camera",
-      "name": "相机",
+      "name": "カメラ",
       "installed": true,
       "visible": true,
       "dock": true,
       "folder": "",
       "icon": ""
     },
-    "safari",
-    "notes",
-    "calendar",
-    "mail",
-    "clock",
-    "reminders",
-    "files",
-    "music",
-    "maps",
-    "weather",
-    "wallet",
-    "health",
-    "find",
-    "calculator",
-    "settings",
+    {
+      "id": "safari",
+      "name": "Safari"
+    },
+    {
+      "id": "notes",
+      "name": "メモ"
+    },
+    {
+      "id": "calendar",
+      "name": "カレンダー"
+    },
+    {
+      "id": "mail",
+      "name": "メール"
+    },
+    {
+      "id": "clock",
+      "name": "時計"
+    },
+    {
+      "id": "reminders",
+      "name": "リマインダー"
+    },
+    {
+      "id": "files",
+      "name": "ファイル"
+    },
+    {
+      "id": "music",
+      "name": "ミュージック"
+    },
+    {
+      "id": "maps",
+      "name": "マップ"
+    },
+    {
+      "id": "weather",
+      "name": "天気"
+    },
+    {
+      "id": "wallet",
+      "name": "ウォレット"
+    },
+    {
+      "id": "health",
+      "name": "ヘルスケア"
+    },
+    {
+      "id": "find",
+      "name": "探す"
+    },
+    {
+      "id": "calculator",
+      "name": "計算機"
+    },
+    {
+      "id": "settings",
+      "name": "設定"
+    },
     "qq",
     "weibo",
     "redbook",
