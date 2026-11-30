@@ -228,7 +228,7 @@ function PhoneRuntime({
         .catch(() => setLoadError("存档失败，请检查浏览器存储权限。"));
   }, [own, creator, work.id, external, ready]);
   useEffect(() => {
-    if (creator || !ready) return;
+    if (creator || !ready || work.variables.lifeDemo === true) return;
     const interval = setInterval(() => {
       const previous = runtimeRef.current;
       const next = advance(work, previous, 1000);
@@ -578,10 +578,21 @@ function PhoneRuntime({
               )}
             </div>
           )}
-          {!creator && s.choices.length > 0 && !locked && (
+          {!creator && work.variables.lifeDemo === true && !locked && (
+            <button style={{position:"absolute",right:12,bottom:38,zIndex:30,border:0,borderRadius:18,padding:"8px 12px",background:"#252b36",color:"white",fontSize:12}}
+              disabled={Number(s.variables.day) >= 3}
+              onClick={() => {
+                let current = runtimeRef.current;
+                if (current.choices.some(c => c.target === "auto")) current = choose(work,current,"auto");
+                update(dispatch(work,current,"lifeNext"));
+              }}>
+              {Number(s.variables.day) >= 3 ? "1/28 · 测试结束" : (s.date ?? "") + " · 继续 →"}
+            </button>
+          )}
+          {!creator && s.choices.length > 0 && !locked && (work.variables.lifeDemo !== true || app === "wechat") && (
             <div className="story-overlay">
-              <span className="eyebrow">故事来到一个岔路口</span>
-              <h3>你会如何选择？</h3>
+              <span className="eyebrow">{work.variables.lifeDemo === true ? "なな" : "故事来到一个岔路口"}</span>
+              <h3>{work.variables.lifeDemo === true ? "返信" : "你会如何选择？"}</h3>
               {s.choices.map((c) => (
                 <button
                   key={c.target}
