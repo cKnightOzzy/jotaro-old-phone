@@ -52,6 +52,7 @@ const definitions: [
   LucideIcon,
   string[],
 ][] = [
+  ["canvas", "Canvas Teacher", "system", "#b52d28", Calendar, ["Courses"]],
   ["phone", "电话", "records", "#30c65a", Phone, ["最近通话", "通讯录"]],
   [
     "messages",
